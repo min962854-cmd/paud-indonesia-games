@@ -1,0 +1,5100 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Game Center PAUD Indonesia: 100 aktivitas edukatif interaktif, gratis, untuk bermain sambil belajar bersama anak usia 4–6 tahun."><title>Game Center PAUD Indonesia</title>
+<style>
+:root{--ink:#213b49;--teal:#097b70;--cream:#fff9ed;--pale:#e9f6f2;--line:#d7e8e5;--gold:#f8bd4c;--white:white}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--cream);font:17px/1.5 system-ui,-apple-system,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid var(--gold);outline-offset:3px}button:disabled{cursor:default}button[hidden],[hidden]{display:none!important}
+header{background:#083f47;color:white;padding:clamp(16px,4vw,38px);border-bottom:6px solid #f8bd4c}
+.nav{max-width:1120px;margin:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}.brand{font-size:13px;letter-spacing:2px;font-weight:800;color:#cef0e6}.nav h1{font-size:clamp(26px,5vw,40px);margin:0;line-height:1.2}
+.controls{display:flex;flex-wrap:wrap;gap:8px}.control{color:white;background:#ffffff18;border:1px solid #ffffff65;padding:10px 12px;border-radius:12px;min-height:44px;font-size:15px;font-weight:700}
+main{max-width:1120px;margin:auto;padding:clamp(14px,3.5vw,30px)}.hero{background:white;border:1px solid var(--line);border-radius:25px;padding:clamp(22px,5vw,42px);box-shadow:0 10px 32px #213b4910;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.hero h2{font-size:clamp(27px,6vw,45px);line-height:1.12;margin:5px 0 15px}.hero p{max-width:630px;margin:0 0 12px}.chip{display:inline-block;background:#e5f4ed;padding:6px 12px;border-radius:40px;font-size:13px;font-weight:700;color:#1b685b}
+.hero-art{width:130px;height:130px;border-radius:32px;background:#f9e7b2;display:grid;place-items:center;font-size:55px;box-shadow:9px 9px #d4ece4;transform:rotate(4deg)}
+.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:22px 0}.filters label{flex:1 1 235px;font-weight:700;font-size:15px}.filters input,.filters select{display:block;width:100%;margin-top:5px;border:1px solid #a7c9c4;border-radius:11px;background:white;padding:12px;color:var(--ink)}
+.list-head{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.list-head h2{font-size:22px;margin:8px 0}.muted{color:#52686f;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:13px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:16px;text-align:left;box-shadow:0 4px 15px #213b4909;display:flex;flex-direction:column;min-height:190px}.card .top{display:flex;align-items:center;justify-content:space-between;gap:8px}.icon{border-radius:13px;background:#f5e8bd;font-size:30px;padding:5px 9px;line-height:1.5}.card h3{font-size:20px;line-height:1.25;margin:11px 0 4px}.card p{font-size:15px;margin:0 0 12px;flex-grow:1}.play,.primary{border:0;border-radius:12px;background:var(--teal);color:white;padding:12px 18px;min-height:48px;font-weight:800}.play{align-self:start;width:100%}.secondary{border:1px solid #b8d7d3;border-radius:12px;background:white;padding:10px 15px;min-height:48px;color:var(--ink);font-weight:700}.screen{max-width:790px;margin:auto;background:white;border-radius:25px;padding:clamp(16px,5vw,34px);border:1px solid var(--line);text-align:center}.screen .navrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}.screen h2{font-size:clamp(24px,5vw,34px);line-height:1.2}.bar{height:12px;border-radius:20px;background:#e6efe9;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:#139c85;border-radius:20px}.visual{white-space:pre-line;font-size:clamp(27px,7vw,48px);line-height:1.65;background:#fff5db;padding:16px;border-radius:15px;margin:12px 0;overflow-wrap:anywhere;min-height:70px}.question{font-size:clamp(21px,4.4vw,29px);margin:16px 0;line-height:1.35}.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:11px;margin:16px 0}.opt{border:2px solid #c7e6df;border-radius:16px;padding:16px 8px;min-height:68px;background:#e9f6f2;color:var(--ink);font-size:clamp(19px,4.4vw,25px);font-weight:800;overflow-wrap:anywhere}.opt.correct{background:#c6efd9;border-color:#238359}.opt.wrong{background:#ffeee0;border-color:#c87b49}.feedback{min-height:56px;font-weight:700;padding:8px;font-size:18px}.memory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:550px;margin:15px auto}.tile{aspect-ratio:1;border-radius:14px;border:2px solid #bcded8;background:#e6f4f0;color:#254852;font-size:clamp(24px,7vw,38px);font-weight:800;min-width:0}.tile.matched{background:#ddf5dc;border-color:#81ba90}.tile.open{background:#fff4cb}.badge{font-size:50px;margin:8px}.note{padding:16px 12px;background:#f4f1e8;border-radius:13px;margin-top:22px;color:#40555d;font-size:15px}footer{text-align:center;padding:25px;color:#52686f;font-size:14px}footer a{color:#075d57;font-weight:700}
+@media(max-width:540px){.hero{grid-template-columns:1fr}.hero-art{display:none}.nav h1{font-size:28px}.memory{gap:7px}.tile{border-radius:10px}.options{grid-template-columns:repeat(2,minmax(0,1fr))}.opt:last-child:nth-child(odd){grid-column:1/-1}.screen{padding:17px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body>
+<header><div class="nav"><div><div class="brand">PAUD INDONESIA</div><h1>Game Center 🎈</h1><div>Ilmu untuk Semua, Belajar Tanpa Batas</div></div><div class="controls"><button class="control" id="voice" aria-pressed="true">🔊 Suara aktif</button><button class="control" id="navHome">Beranda</button></div></div></header>
+<main id="main" aria-live="off"></main><footer><a href="https://paud92.wordpress.com/">Kembali ke PAUD Indonesia</a> · Gratis · Tanpa akun, iklan, atau pengumpulan data pribadi</footer>
+<script>
+'use strict';
+const G=[
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Petualangan Angka",
+    "desc": "Hitung apel, dari 1–5 dan 1–10.",
+    "icon": "🍎",
+    "rows": [],
+    "mode": "count"
+  },
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Keranjang Buah",
+    "desc": "Cocokkan jumlah buah dengan lambang bilangan.",
+    "icon": "🍐",
+    "rows": [
+      {
+        "q": "Berapa buah pir?",
+        "a": "1",
+        "opts": [
+          "1",
+          "2",
+          "3"
+        ],
+        "v": "🍐 "
+      },
+      {
+        "q": "Berapa buah pir?",
+        "a": "2",
+        "opts": [
+          "2",
+          "1",
+          "3"
+        ],
+        "v": "🍐 🍐 "
+      },
+      {
+        "q": "Berapa buah pir?",
+        "a": "3",
+        "opts": [
+          "3",
+          "1",
+          "2"
+        ],
+        "v": "🍐 🍐 🍐 "
+      },
+      {
+        "q": "Berapa buah pir?",
+        "a": "4",
+        "opts": [
+          "4",
+          "1",
+          "2"
+        ],
+        "v": "🍐 🍐 🍐 🍐 "
+      },
+      {
+        "q": "Berapa buah pir?",
+        "a": "5",
+        "opts": [
+          "5",
+          "1",
+          "2"
+        ],
+        "v": "🍐 🍐 🍐 🍐 🍐 "
+      },
+      {
+        "q": "Berapa buah pir?",
+        "a": "6",
+        "opts": [
+          "6",
+          "1",
+          "2"
+        ],
+        "v": "🍐 🍐 🍐 🍐 🍐 🍐 "
+      },
+      {
+        "q": "Berapa buah pir?",
+        "a": "7",
+        "opts": [
+          "7",
+          "1",
+          "2"
+        ],
+        "v": "🍐 🍐 🍐 🍐 🍐 🍐 🍐 "
+      },
+      {
+        "q": "Berapa buah pir?",
+        "a": "8",
+        "opts": [
+          "8",
+          "1",
+          "2"
+        ],
+        "v": "🍐 🍐 🍐 🍐 🍐 🍐 🍐 🍐 "
+      },
+      {
+        "q": "Berapa buah pir?",
+        "a": "9",
+        "opts": [
+          "9",
+          "1",
+          "2"
+        ],
+        "v": "🍐 🍐 🍐 🍐 🍐 🍐 🍐 🍐 🍐 "
+      },
+      {
+        "q": "Berapa buah pir?",
+        "a": "10",
+        "opts": [
+          "10",
+          "1",
+          "2"
+        ],
+        "v": "🍐 🍐 🍐 🍐 🍐 🍐 🍐 🍐 🍐 🍐 "
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Mana Lebih Banyak?",
+    "desc": "Bandingkan dua kelompok benda.",
+    "icon": "🦋",
+    "rows": [
+      {
+        "q": "Kelompok mana lebih banyak?",
+        "a": "B",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🦋 🦋 \nB: 🌼 🌼 🌼 🌼 "
+      },
+      {
+        "q": "Kelompok mana lebih banyak?",
+        "a": "A",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🦋 🦋 🦋 🦋 🦋 \nB: 🌼 🌼 🌼 "
+      },
+      {
+        "q": "Kelompok mana lebih banyak?",
+        "a": "B",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🦋 \nB: 🌼 🌼 🌼 "
+      },
+      {
+        "q": "Kelompok mana lebih banyak?",
+        "a": "B",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🦋 🦋 🦋 🦋 \nB: 🌼 🌼 🌼 🌼 🌼 🌼 "
+      },
+      {
+        "q": "Kelompok mana lebih banyak?",
+        "a": "A",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🦋 🦋 🦋 🦋 🦋 🦋 🦋 \nB: 🌼 🌼 🌼 🌼 🌼 "
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Mana Lebih Sedikit?",
+    "desc": "Kenali kelompok berjumlah lebih kecil.",
+    "icon": "🐟",
+    "rows": [
+      {
+        "q": "Kelompok mana lebih sedikit?",
+        "a": "A",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🐟 🐟 \nB: 🐠 🐠 🐠 🐠 "
+      },
+      {
+        "q": "Kelompok mana lebih sedikit?",
+        "a": "B",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🐟 🐟 🐟 🐟 🐟 \nB: 🐠 🐠 🐠 "
+      },
+      {
+        "q": "Kelompok mana lebih sedikit?",
+        "a": "A",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🐟 \nB: 🐠 🐠 🐠 "
+      },
+      {
+        "q": "Kelompok mana lebih sedikit?",
+        "a": "A",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🐟 🐟 🐟 🐟 \nB: 🐠 🐠 🐠 🐠 🐠 🐠 "
+      },
+      {
+        "q": "Kelompok mana lebih sedikit?",
+        "a": "B",
+        "opts": [
+          "A",
+          "B",
+          "Sama"
+        ],
+        "v": "A: 🐟 🐟 🐟 🐟 🐟 🐟 🐟 \nB: 🐠 🐠 🐠 🐠 🐠 "
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Angka yang Hilang",
+    "desc": "Lengkapi urutan bilangan.",
+    "icon": "🔢",
+    "rows": [
+      {
+        "q": "Angka apa yang hilang?",
+        "a": "2",
+        "opts": [
+          "2",
+          "1",
+          "3"
+        ],
+        "v": "1  ·  ?  ·  3"
+      },
+      {
+        "q": "Angka apa yang hilang?",
+        "a": "3",
+        "opts": [
+          "3",
+          "1",
+          "2"
+        ],
+        "v": "2  ·  ?  ·  4"
+      },
+      {
+        "q": "Angka apa yang hilang?",
+        "a": "4",
+        "opts": [
+          "4",
+          "1",
+          "2"
+        ],
+        "v": "3  ·  ?  ·  5"
+      },
+      {
+        "q": "Angka apa yang hilang?",
+        "a": "5",
+        "opts": [
+          "5",
+          "1",
+          "2"
+        ],
+        "v": "4  ·  ?  ·  6"
+      },
+      {
+        "q": "Angka apa yang hilang?",
+        "a": "6",
+        "opts": [
+          "6",
+          "1",
+          "2"
+        ],
+        "v": "5  ·  ?  ·  7"
+      },
+      {
+        "q": "Angka apa yang hilang?",
+        "a": "7",
+        "opts": [
+          "7",
+          "1",
+          "2"
+        ],
+        "v": "6  ·  ?  ·  8"
+      },
+      {
+        "q": "Angka apa yang hilang?",
+        "a": "8",
+        "opts": [
+          "8",
+          "1",
+          "2"
+        ],
+        "v": "7  ·  ?  ·  9"
+      },
+      {
+        "q": "Angka apa yang hilang?",
+        "a": "9",
+        "opts": [
+          "9",
+          "1",
+          "2"
+        ],
+        "v": "8  ·  ?  ·  10"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Pasangan Sama Banyak",
+    "desc": "Temukan kelompok dengan jumlah sama.",
+    "icon": "🧩",
+    "rows": [
+      {
+        "q": "Mana yang sama banyak dengan apel?",
+        "a": "1 jeruk",
+        "opts": [
+          "1 jeruk",
+          "2 jeruk",
+          "3 jeruk"
+        ],
+        "v": "🍎 "
+      },
+      {
+        "q": "Mana yang sama banyak dengan apel?",
+        "a": "2 jeruk",
+        "opts": [
+          "2 jeruk",
+          "1 jeruk",
+          "3 jeruk"
+        ],
+        "v": "🍎 🍎 "
+      },
+      {
+        "q": "Mana yang sama banyak dengan apel?",
+        "a": "3 jeruk",
+        "opts": [
+          "3 jeruk",
+          "1 jeruk",
+          "2 jeruk"
+        ],
+        "v": "🍎 🍎 🍎 "
+      },
+      {
+        "q": "Mana yang sama banyak dengan apel?",
+        "a": "4 jeruk",
+        "opts": [
+          "4 jeruk",
+          "1 jeruk",
+          "2 jeruk"
+        ],
+        "v": "🍎 🍎 🍎 🍎 "
+      },
+      {
+        "q": "Mana yang sama banyak dengan apel?",
+        "a": "5 jeruk",
+        "opts": [
+          "5 jeruk",
+          "1 jeruk",
+          "2 jeruk"
+        ],
+        "v": "🍎 🍎 🍎 🍎 🍎 "
+      },
+      {
+        "q": "Mana yang sama banyak dengan apel?",
+        "a": "6 jeruk",
+        "opts": [
+          "6 jeruk",
+          "1 jeruk",
+          "2 jeruk"
+        ],
+        "v": "🍎 🍎 🍎 🍎 🍎 🍎 "
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Tambah Satu",
+    "desc": "Pahami penambahan sederhana dengan gambar.",
+    "icon": "➕",
+    "rows": [
+      {
+        "q": "Ada apel, datang satu lagi. Jumlahnya?",
+        "a": "2",
+        "opts": [
+          "2",
+          "1",
+          "3"
+        ],
+        "v": "🍎  + 🍎"
+      },
+      {
+        "q": "Ada apel, datang satu lagi. Jumlahnya?",
+        "a": "3",
+        "opts": [
+          "3",
+          "1",
+          "2"
+        ],
+        "v": "🍎 🍎  + 🍎"
+      },
+      {
+        "q": "Ada apel, datang satu lagi. Jumlahnya?",
+        "a": "4",
+        "opts": [
+          "4",
+          "1",
+          "2"
+        ],
+        "v": "🍎 🍎 🍎  + 🍎"
+      },
+      {
+        "q": "Ada apel, datang satu lagi. Jumlahnya?",
+        "a": "5",
+        "opts": [
+          "5",
+          "1",
+          "2"
+        ],
+        "v": "🍎 🍎 🍎 🍎  + 🍎"
+      },
+      {
+        "q": "Ada apel, datang satu lagi. Jumlahnya?",
+        "a": "6",
+        "opts": [
+          "6",
+          "1",
+          "2"
+        ],
+        "v": "🍎 🍎 🍎 🍎 🍎  + 🍎"
+      },
+      {
+        "q": "Ada apel, datang satu lagi. Jumlahnya?",
+        "a": "7",
+        "opts": [
+          "7",
+          "1",
+          "2"
+        ],
+        "v": "🍎 🍎 🍎 🍎 🍎 🍎  + 🍎"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Ambil Satu",
+    "desc": "Pahami pengurangan dengan benda.",
+    "icon": "➖",
+    "rows": [
+      {
+        "q": "Ambil satu apel. Berapa yang tersisa?",
+        "a": "1",
+        "opts": [
+          "1",
+          "0",
+          "2"
+        ],
+        "v": "🍎 🍎 "
+      },
+      {
+        "q": "Ambil satu apel. Berapa yang tersisa?",
+        "a": "2",
+        "opts": [
+          "2",
+          "0",
+          "1"
+        ],
+        "v": "🍎 🍎 🍎 "
+      },
+      {
+        "q": "Ambil satu apel. Berapa yang tersisa?",
+        "a": "3",
+        "opts": [
+          "3",
+          "0",
+          "1"
+        ],
+        "v": "🍎 🍎 🍎 🍎 "
+      },
+      {
+        "q": "Ambil satu apel. Berapa yang tersisa?",
+        "a": "4",
+        "opts": [
+          "4",
+          "0",
+          "1"
+        ],
+        "v": "🍎 🍎 🍎 🍎 🍎 "
+      },
+      {
+        "q": "Ambil satu apel. Berapa yang tersisa?",
+        "a": "5",
+        "opts": [
+          "5",
+          "0",
+          "1"
+        ],
+        "v": "🍎 🍎 🍎 🍎 🍎 🍎 "
+      },
+      {
+        "q": "Ambil satu apel. Berapa yang tersisa?",
+        "a": "6",
+        "opts": [
+          "6",
+          "0",
+          "1"
+        ],
+        "v": "🍎 🍎 🍎 🍎 🍎 🍎 🍎 "
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Urutkan dari Kecil",
+    "desc": "Pilih urutan dari bilangan terkecil.",
+    "icon": "📶",
+    "rows": [
+      {
+        "q": "Mana urutan dari kecil ke besar?",
+        "a": "1, 2, 3",
+        "opts": [
+          "1, 2, 3",
+          "3, 1, 2",
+          "2, 3, 1"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana urutan dari kecil ke besar?",
+        "a": "2, 4, 6",
+        "opts": [
+          "2, 4, 6",
+          "6, 4, 2",
+          "4, 2, 6"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana urutan dari kecil ke besar?",
+        "a": "3, 5, 7",
+        "opts": [
+          "3, 5, 7",
+          "5, 7, 3",
+          "7, 5, 3"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana urutan dari kecil ke besar?",
+        "a": "4, 8, 9",
+        "opts": [
+          "4, 8, 9",
+          "8, 9, 4",
+          "9, 4, 8"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Angka & Numerasi",
+    "title": "Sebelum dan Sesudah",
+    "desc": "Kenali tetangga angka.",
+    "icon": "🚂",
+    "rows": [
+      {
+        "q": "Angka setelah 1?",
+        "a": "2",
+        "opts": [
+          "2",
+          "1",
+          "3"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Angka setelah 3?",
+        "a": "4",
+        "opts": [
+          "4",
+          "1",
+          "2"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Angka setelah 5?",
+        "a": "6",
+        "opts": [
+          "6",
+          "1",
+          "2"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Angka setelah 7?",
+        "a": "8",
+        "opts": [
+          "8",
+          "1",
+          "2"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Angka sebelum 3?",
+        "a": "2",
+        "opts": [
+          "2",
+          "1",
+          "3"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Angka sebelum 5?",
+        "a": "4",
+        "opts": [
+          "4",
+          "1",
+          "2"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Angka sebelum 7?",
+        "a": "6",
+        "opts": [
+          "6",
+          "1",
+          "2"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Angka sebelum 9?",
+        "a": "8",
+        "opts": [
+          "8",
+          "1",
+          "2"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Kenali Huruf Vokal",
+    "desc": "Temukan huruf vokal yang diminta.",
+    "icon": "🔤",
+    "rows": [
+      {
+        "q": "Temukan huruf A.",
+        "a": "A",
+        "opts": [
+          "A",
+          "I",
+          "U"
+        ],
+        "v": "A"
+      },
+      {
+        "q": "Temukan huruf I.",
+        "a": "I",
+        "opts": [
+          "I",
+          "A",
+          "U"
+        ],
+        "v": "I"
+      },
+      {
+        "q": "Temukan huruf U.",
+        "a": "U",
+        "opts": [
+          "U",
+          "A",
+          "I"
+        ],
+        "v": "U"
+      },
+      {
+        "q": "Temukan huruf E.",
+        "a": "E",
+        "opts": [
+          "E",
+          "A",
+          "I"
+        ],
+        "v": "E"
+      },
+      {
+        "q": "Temukan huruf O.",
+        "a": "O",
+        "opts": [
+          "O",
+          "A",
+          "I"
+        ],
+        "v": "O"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Huruf Awal Buah",
+    "desc": "Cocokkan huruf awal nama buah.",
+    "icon": "🍌",
+    "rows": [
+      {
+        "q": "Huruf pertama kata Apel?",
+        "a": "A",
+        "opts": [
+          "A",
+          "B",
+          "J"
+        ],
+        "v": "🍎"
+      },
+      {
+        "q": "Huruf pertama kata Pisang?",
+        "a": "P",
+        "opts": [
+          "P",
+          "A",
+          "B"
+        ],
+        "v": "🍌"
+      },
+      {
+        "q": "Huruf pertama kata Jeruk?",
+        "a": "J",
+        "opts": [
+          "J",
+          "A",
+          "B"
+        ],
+        "v": "🍊"
+      },
+      {
+        "q": "Huruf pertama kata Mangga?",
+        "a": "M",
+        "opts": [
+          "M",
+          "A",
+          "B"
+        ],
+        "v": "🥭"
+      },
+      {
+        "q": "Huruf pertama kata Semangka?",
+        "a": "S",
+        "opts": [
+          "S",
+          "A",
+          "B"
+        ],
+        "v": "🍉"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Huruf Awal Hewan",
+    "desc": "Dengar nama hewan lalu pilih huruf awal.",
+    "icon": "🐘",
+    "rows": [
+      {
+        "q": "Huruf pertama kata Gajah?",
+        "a": "G",
+        "opts": [
+          "G",
+          "K",
+          "A"
+        ],
+        "v": "🐘"
+      },
+      {
+        "q": "Huruf pertama kata Kucing?",
+        "a": "K",
+        "opts": [
+          "K",
+          "A",
+          "B"
+        ],
+        "v": "🐱"
+      },
+      {
+        "q": "Huruf pertama kata Ayam?",
+        "a": "A",
+        "opts": [
+          "A",
+          "K",
+          "B"
+        ],
+        "v": "🐔"
+      },
+      {
+        "q": "Huruf pertama kata Ikan?",
+        "a": "I",
+        "opts": [
+          "I",
+          "K",
+          "A"
+        ],
+        "v": "🐟"
+      },
+      {
+        "q": "Huruf pertama kata Sapi?",
+        "a": "S",
+        "opts": [
+          "S",
+          "K",
+          "A"
+        ],
+        "v": "🐄"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Huruf Besar dan Kecil",
+    "desc": "Pasangkan bentuk huruf.",
+    "icon": "Aa",
+    "rows": [
+      {
+        "q": "Huruf kecil dari A?",
+        "a": "a",
+        "opts": [
+          "a",
+          "b",
+          "c"
+        ],
+        "v": "A"
+      },
+      {
+        "q": "Huruf kecil dari B?",
+        "a": "b",
+        "opts": [
+          "b",
+          "a",
+          "c"
+        ],
+        "v": "B"
+      },
+      {
+        "q": "Huruf kecil dari C?",
+        "a": "c",
+        "opts": [
+          "c",
+          "a",
+          "b"
+        ],
+        "v": "C"
+      },
+      {
+        "q": "Huruf kecil dari D?",
+        "a": "d",
+        "opts": [
+          "d",
+          "a",
+          "b"
+        ],
+        "v": "D"
+      },
+      {
+        "q": "Huruf kecil dari E?",
+        "a": "e",
+        "opts": [
+          "e",
+          "a",
+          "b"
+        ],
+        "v": "E"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Kata Berima",
+    "desc": "Dengarkan akhiran bunyi yang sama.",
+    "icon": "🎵",
+    "rows": [
+      {
+        "q": "Kata mana berima dengan mata?",
+        "a": "kata",
+        "opts": [
+          "kata",
+          "buku",
+          "bola"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kata mana berima dengan batu?",
+        "a": "satu",
+        "opts": [
+          "satu",
+          "padi",
+          "ikan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kata mana berima dengan topi?",
+        "a": "kopi",
+        "opts": [
+          "kopi",
+          "buku",
+          "baju"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kata mana berima dengan tali?",
+        "a": "kali",
+        "opts": [
+          "kali",
+          "kaki",
+          "meja"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Suku Kata",
+    "desc": "Pilih cara memenggal kata sederhana.",
+    "icon": "🗣️",
+    "rows": [
+      {
+        "q": "Bagaimana memenggal kata baju?",
+        "a": "ba-ju",
+        "opts": [
+          "ba-ju",
+          "baj-u",
+          "b-a-ju"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bagaimana memenggal kata mata?",
+        "a": "ma-ta",
+        "opts": [
+          "ma-ta",
+          "mat-a",
+          "m-ata"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bagaimana memenggal kata meja?",
+        "a": "me-ja",
+        "opts": [
+          "me-ja",
+          "mej-a",
+          "m-eja"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bagaimana memenggal kata buku?",
+        "a": "bu-ku",
+        "opts": [
+          "bu-ku",
+          "buk-u",
+          "b-uku"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Kosakata Benda",
+    "desc": "Cocokkan gambar dan nama benda.",
+    "icon": "📚",
+    "rows": [
+      {
+        "q": "Apa nama benda ini?",
+        "a": "buku",
+        "opts": [
+          "buku",
+          "tas",
+          "gelas"
+        ],
+        "v": "📖"
+      },
+      {
+        "q": "Apa nama benda ini?",
+        "a": "tas",
+        "opts": [
+          "tas",
+          "buku",
+          "gelas"
+        ],
+        "v": "🎒"
+      },
+      {
+        "q": "Apa nama benda ini?",
+        "a": "gelas",
+        "opts": [
+          "gelas",
+          "buku",
+          "tas"
+        ],
+        "v": "🥛"
+      },
+      {
+        "q": "Apa nama benda ini?",
+        "a": "pensil",
+        "opts": [
+          "pensil",
+          "buku",
+          "tas"
+        ],
+        "v": "✏️"
+      },
+      {
+        "q": "Apa nama benda ini?",
+        "a": "sepatu",
+        "opts": [
+          "sepatu",
+          "buku",
+          "tas"
+        ],
+        "v": "👟"
+      },
+      {
+        "q": "Apa nama benda ini?",
+        "a": "payung",
+        "opts": [
+          "payung",
+          "buku",
+          "tas"
+        ],
+        "v": "☂️"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Lawan Kata",
+    "desc": "Kenali pasangan kata yang berlawanan.",
+    "icon": "↔️",
+    "rows": [
+      {
+        "q": "Lawan kata besar?",
+        "a": "kecil",
+        "opts": [
+          "kecil",
+          "panjang",
+          "tinggi"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Lawan kata panas?",
+        "a": "dingin",
+        "opts": [
+          "dingin",
+          "merah",
+          "terang"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Lawan kata tinggi?",
+        "a": "rendah",
+        "opts": [
+          "rendah",
+          "basah",
+          "dekat"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Lawan kata cepat?",
+        "a": "lambat",
+        "opts": [
+          "lambat",
+          "jauh",
+          "berat"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Dengarkan Cerita Mini",
+    "desc": "Pahami informasi dari cerita pendek.",
+    "icon": "📖",
+    "rows": [
+      {
+        "q": "Rani membawa payung saat hujan. Apa yang dibawa?",
+        "a": "payung",
+        "opts": [
+          "payung",
+          "buku",
+          "bola"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bima melihat dua ikan di kolam. Apa yang dilihat?",
+        "a": "ikan",
+        "opts": [
+          "ikan",
+          "kucing",
+          "burung"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Siti menanam bunga dan menyiramnya. Apa yang ditanam?",
+        "a": "bunga",
+        "opts": [
+          "bunga",
+          "batu",
+          "kertas"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Doni membantu ibu merapikan meja. Apa yang dirapikan?",
+        "a": "meja",
+        "opts": [
+          "meja",
+          "sepeda",
+          "lemari"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Huruf & Bahasa",
+    "title": "Kalimat Santun",
+    "desc": "Pilih ungkapan yang sesuai.",
+    "icon": "💬",
+    "rows": [
+      {
+        "q": "Mau meminjam pensil teman. Ucapkan?",
+        "a": "Boleh pinjam pensil?",
+        "opts": [
+          "Boleh pinjam pensil?",
+          "Berikan sekarang!",
+          "Aku ambil saja."
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman membantumu. Ucapkan?",
+        "a": "Terima kasih",
+        "opts": [
+          "Terima kasih",
+          "Pergi sana",
+          "Tidak mau"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Tidak sengaja menyenggol teman. Ucapkan?",
+        "a": "Maaf",
+        "opts": [
+          "Maaf",
+          "Selamat pagi",
+          "Aku dulu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bertemu guru pagi hari. Ucapkan?",
+        "a": "Selamat pagi",
+        "opts": [
+          "Selamat pagi",
+          "Sampai jumpa",
+          "Terima kasih"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Pelangi Warna",
+    "desc": "Sebut nama warna yang terlihat.",
+    "icon": "🌈",
+    "rows": [
+      {
+        "q": "Warna apa ini?",
+        "a": "merah",
+        "opts": [
+          "merah",
+          "kuning",
+          "biru"
+        ],
+        "v": "🔴"
+      },
+      {
+        "q": "Warna apa ini?",
+        "a": "kuning",
+        "opts": [
+          "kuning",
+          "merah",
+          "biru"
+        ],
+        "v": "🟡"
+      },
+      {
+        "q": "Warna apa ini?",
+        "a": "biru",
+        "opts": [
+          "biru",
+          "merah",
+          "kuning"
+        ],
+        "v": "🔵"
+      },
+      {
+        "q": "Warna apa ini?",
+        "a": "hijau",
+        "opts": [
+          "hijau",
+          "merah",
+          "kuning"
+        ],
+        "v": "🟢"
+      },
+      {
+        "q": "Warna apa ini?",
+        "a": "ungu",
+        "opts": [
+          "ungu",
+          "merah",
+          "kuning"
+        ],
+        "v": "🟣"
+      },
+      {
+        "q": "Warna apa ini?",
+        "a": "oranye",
+        "opts": [
+          "oranye",
+          "merah",
+          "kuning"
+        ],
+        "v": "🟠"
+      },
+      {
+        "q": "Warna apa ini?",
+        "a": "cokelat",
+        "opts": [
+          "cokelat",
+          "merah",
+          "kuning"
+        ],
+        "v": "🟤"
+      },
+      {
+        "q": "Warna apa ini?",
+        "a": "hitam",
+        "opts": [
+          "hitam",
+          "merah",
+          "kuning"
+        ],
+        "v": "⚫"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Cari Warna yang Sama",
+    "desc": "Cocokkan lingkaran berwarna.",
+    "icon": "🎨",
+    "rows": [
+      {
+        "q": "Pilih warna yang sama.",
+        "a": "🔴",
+        "opts": [
+          "🔴",
+          "🟡",
+          "🔵"
+        ],
+        "v": "🔴"
+      },
+      {
+        "q": "Pilih warna yang sama.",
+        "a": "🟡",
+        "opts": [
+          "🟡",
+          "🔴",
+          "🔵"
+        ],
+        "v": "🟡"
+      },
+      {
+        "q": "Pilih warna yang sama.",
+        "a": "🔵",
+        "opts": [
+          "🔵",
+          "🔴",
+          "🟡"
+        ],
+        "v": "🔵"
+      },
+      {
+        "q": "Pilih warna yang sama.",
+        "a": "🟢",
+        "opts": [
+          "🟢",
+          "🔴",
+          "🟡"
+        ],
+        "v": "🟢"
+      },
+      {
+        "q": "Pilih warna yang sama.",
+        "a": "🟣",
+        "opts": [
+          "🟣",
+          "🔴",
+          "🟡"
+        ],
+        "v": "🟣"
+      },
+      {
+        "q": "Pilih warna yang sama.",
+        "a": "🟠",
+        "opts": [
+          "🟠",
+          "🔴",
+          "🟡"
+        ],
+        "v": "🟠"
+      },
+      {
+        "q": "Pilih warna yang sama.",
+        "a": "🟤",
+        "opts": [
+          "🟤",
+          "🔴",
+          "🟡"
+        ],
+        "v": "🟤"
+      },
+      {
+        "q": "Pilih warna yang sama.",
+        "a": "⚫",
+        "opts": [
+          "⚫",
+          "🔴",
+          "🟡"
+        ],
+        "v": "⚫"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Warna Buah",
+    "desc": "Kenali warna buah berdasarkan gambar.",
+    "icon": "🍓",
+    "rows": [
+      {
+        "q": "Apa warna gambar buah ini?",
+        "a": "merah",
+        "opts": [
+          "merah",
+          "kuning",
+          "hijau"
+        ],
+        "v": "🍓"
+      },
+      {
+        "q": "Apa warna gambar buah ini?",
+        "a": "kuning",
+        "opts": [
+          "kuning",
+          "merah",
+          "hijau"
+        ],
+        "v": "🍌"
+      },
+      {
+        "q": "Apa warna gambar buah ini?",
+        "a": "hijau",
+        "opts": [
+          "hijau",
+          "merah",
+          "kuning"
+        ],
+        "v": "🍏"
+      },
+      {
+        "q": "Apa warna gambar buah ini?",
+        "a": "ungu",
+        "opts": [
+          "ungu",
+          "merah",
+          "kuning"
+        ],
+        "v": "🍇"
+      },
+      {
+        "q": "Apa warna gambar buah ini?",
+        "a": "oranye",
+        "opts": [
+          "oranye",
+          "merah",
+          "kuning"
+        ],
+        "v": "🍊"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Campur Cat",
+    "desc": "Kenali hasil mencampur cat warna dasar.",
+    "icon": "🖌️",
+    "rows": [
+      {
+        "q": "Cat merah + kuning biasanya menjadi?",
+        "a": "oranye",
+        "opts": [
+          "oranye",
+          "ungu",
+          "hijau"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Cat biru + kuning biasanya menjadi?",
+        "a": "hijau",
+        "opts": [
+          "hijau",
+          "merah",
+          "ungu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Cat merah + biru biasanya menjadi?",
+        "a": "ungu",
+        "opts": [
+          "ungu",
+          "kuning",
+          "hijau"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Cat putih + merah menghasilkan warna lebih muda yaitu?",
+        "a": "merah muda",
+        "opts": [
+          "merah muda",
+          "hijau tua",
+          "biru"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Pola Warna AB",
+    "desc": "Lengkapi pola dua warna bergantian.",
+    "icon": "🔴",
+    "rows": [
+      {
+        "q": "Warna apa selanjutnya?",
+        "a": "🔴",
+        "opts": [
+          "🔴",
+          "🔵",
+          "🟡"
+        ],
+        "v": "🔴 🔵 🔴 🔵 ?"
+      },
+      {
+        "q": "Warna apa selanjutnya?",
+        "a": "🟢",
+        "opts": [
+          "🟢",
+          "🟡",
+          "🔵"
+        ],
+        "v": "🟢 🟡 🟢 🟡 ?"
+      },
+      {
+        "q": "Warna apa selanjutnya?",
+        "a": "🟠",
+        "opts": [
+          "🟠",
+          "🟣",
+          "🔴"
+        ],
+        "v": "🟠 🟣 🟠 🟣 ?"
+      },
+      {
+        "q": "Warna apa selanjutnya?",
+        "a": "🟤",
+        "opts": [
+          "🟤",
+          "⚫",
+          "🟢"
+        ],
+        "v": "🟤 ⚫ 🟤 ⚫ ?"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Pola Warna AAB",
+    "desc": "Lengkapi pola dua benda sama lalu satu berbeda.",
+    "icon": "🟣",
+    "rows": [
+      {
+        "q": "Warna apa selanjutnya?",
+        "a": "🔵",
+        "opts": [
+          "🔴",
+          "🔵",
+          "🟡"
+        ],
+        "v": "🔴 🔴 🔵 🔴 🔴 ?"
+      },
+      {
+        "q": "Warna apa selanjutnya?",
+        "a": "🟡",
+        "opts": [
+          "🟢",
+          "🟡",
+          "🔵"
+        ],
+        "v": "🟢 🟢 🟡 🟢 🟢 ?"
+      },
+      {
+        "q": "Warna apa selanjutnya?",
+        "a": "🟣",
+        "opts": [
+          "🟠",
+          "🟣",
+          "🔴"
+        ],
+        "v": "🟠 🟠 🟣 🟠 🟠 ?"
+      },
+      {
+        "q": "Warna apa selanjutnya?",
+        "a": "⚫",
+        "opts": [
+          "🟤",
+          "⚫",
+          "🟢"
+        ],
+        "v": "🟤 🟤 ⚫ 🟤 🟤 ?"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Warna Terang dan Gelap",
+    "desc": "Bandingkan warna terang dan gelap.",
+    "icon": "🌗",
+    "rows": [
+      {
+        "q": "Mana lebih terang daripada hitam?",
+        "a": "putih",
+        "opts": [
+          "putih",
+          "hitam pekat",
+          "abu sangat gelap"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana lebih gelap daripada putih?",
+        "a": "hitam",
+        "opts": [
+          "hitam",
+          "putih",
+          "krem terang"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Cat apa membuat warna lebih muda?",
+        "a": "putih",
+        "opts": [
+          "putih",
+          "hitam",
+          "cokelat tua"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Warna mana mudah terlihat pada kertas hitam?",
+        "a": "putih",
+        "opts": [
+          "putih",
+          "hitam",
+          "abu sangat gelap"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Alat Seni",
+    "desc": "Temukan alat yang sesuai untuk kegiatan seni.",
+    "icon": "🖍️",
+    "rows": [
+      {
+        "q": "Untuk menggambar garis berwarna, gunakan?",
+        "a": "krayon",
+        "opts": [
+          "krayon",
+          "sendok",
+          "sepatu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Untuk menempel kertas, gunakan?",
+        "a": "lem",
+        "opts": [
+          "lem",
+          "sabun",
+          "sisir"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Untuk melukis cat, gunakan?",
+        "a": "kuas",
+        "opts": [
+          "kuas",
+          "garpu",
+          "penghapus"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Untuk memotong kertas dengan pendamping, gunakan?",
+        "a": "gunting anak",
+        "opts": [
+          "gunting anak",
+          "penggaris",
+          "kuas"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Irama Tepuk",
+    "desc": "Lanjutan pola gerak berulang.",
+    "icon": "👏",
+    "rows": [
+      {
+        "q": "Gerakan apa selanjutnya?",
+        "a": "Tepuk",
+        "opts": [
+          "Tepuk",
+          "Ketuk",
+          "Lompat"
+        ],
+        "v": "Tepuk • Ketuk • Tepuk • Ketuk • ?"
+      },
+      {
+        "q": "Gerakan apa selanjutnya?",
+        "a": "Ketuk",
+        "opts": [
+          "Ketuk",
+          "Diam",
+          "Tepuk"
+        ],
+        "v": "Ketuk • Diam • Ketuk • Diam • ?"
+      },
+      {
+        "q": "Gerakan apa selanjutnya?",
+        "a": "Lompat",
+        "opts": [
+          "Lompat",
+          "Tepuk",
+          "Diam"
+        ],
+        "v": "Lompat • Tepuk • Lompat • Tepuk • ?"
+      },
+      {
+        "q": "Gerakan apa selanjutnya?",
+        "a": "Tepuk",
+        "opts": [
+          "Tepuk",
+          "Diam",
+          "Ketuk"
+        ],
+        "v": "Tepuk • Diam • Tepuk • Diam • ?"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Warna & Seni",
+    "title": "Pilih Ekspresi Karya",
+    "desc": "Menghargai pilihan seni yang beragam.",
+    "icon": "🖼️",
+    "rows": [
+      {
+        "q": "Teman menggambar bunga biru. Bagaimana sikapmu?",
+        "a": "Hargai pilihannya",
+        "opts": [
+          "Hargai pilihannya",
+          "Robek gambarnya",
+          "Paksa jadi merah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Ingin melukis bersama. Apa yang dilakukan?",
+        "a": "Berbagi alat",
+        "opts": [
+          "Berbagi alat",
+          "Rebut kuas",
+          "Buang cat"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Setelah selesai melukis, apa yang dilakukan?",
+        "a": "Rapikan alat",
+        "opts": [
+          "Rapikan alat",
+          "Tinggal cat terbuka",
+          "Coret meja"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Gambar sendiri berbeda dengan teman. Bagaimana?",
+        "a": "Boleh berbeda",
+        "opts": [
+          "Boleh berbeda",
+          "Harus sama",
+          "Sembunyikan karya"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Kenali Bangun",
+    "desc": "Nama bentuk dasar.",
+    "icon": "🔺",
+    "rows": [
+      {
+        "q": "Apa nama bentuk ini?",
+        "a": "lingkaran",
+        "opts": [
+          "lingkaran",
+          "persegi",
+          "segitiga"
+        ],
+        "v": "●"
+      },
+      {
+        "q": "Apa nama bentuk ini?",
+        "a": "persegi",
+        "opts": [
+          "persegi",
+          "lingkaran",
+          "segitiga"
+        ],
+        "v": "■"
+      },
+      {
+        "q": "Apa nama bentuk ini?",
+        "a": "segitiga",
+        "opts": [
+          "segitiga",
+          "lingkaran",
+          "persegi"
+        ],
+        "v": "▲"
+      },
+      {
+        "q": "Apa nama bentuk ini?",
+        "a": "persegi panjang",
+        "opts": [
+          "persegi panjang",
+          "lingkaran",
+          "persegi"
+        ],
+        "v": "▬"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Pasangkan Bentuk",
+    "desc": "Temukan bangun yang sama.",
+    "icon": "🟦",
+    "rows": [
+      {
+        "q": "Pilih bentuk yang sama.",
+        "a": "●",
+        "opts": [
+          "●",
+          "■",
+          "▲"
+        ],
+        "v": "●"
+      },
+      {
+        "q": "Pilih bentuk yang sama.",
+        "a": "■",
+        "opts": [
+          "■",
+          "●",
+          "▲"
+        ],
+        "v": "■"
+      },
+      {
+        "q": "Pilih bentuk yang sama.",
+        "a": "▲",
+        "opts": [
+          "▲",
+          "●",
+          "■"
+        ],
+        "v": "▲"
+      },
+      {
+        "q": "Pilih bentuk yang sama.",
+        "a": "▬",
+        "opts": [
+          "▬",
+          "●",
+          "■"
+        ],
+        "v": "▬"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Bentuk di Rumah",
+    "desc": "Temukan bentuk benda sehari-hari.",
+    "icon": "🏠",
+    "rows": [
+      {
+        "q": "Piring datar bulat menyerupai?",
+        "a": "lingkaran",
+        "opts": [
+          "lingkaran",
+          "segitiga",
+          "persegi"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Pintu biasanya menyerupai?",
+        "a": "persegi panjang",
+        "opts": [
+          "persegi panjang",
+          "lingkaran",
+          "segitiga"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Ubin yang panjang dan lebarnya sama menyerupai?",
+        "a": "persegi",
+        "opts": [
+          "persegi",
+          "lingkaran",
+          "segitiga"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Atap rumah pada gambar sederhana sering berbentuk?",
+        "a": "segitiga",
+        "opts": [
+          "segitiga",
+          "lingkaran",
+          "persegi panjang"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Berapa Sudut?",
+    "desc": "Hitung pojok bentuk sederhana.",
+    "icon": "📐",
+    "rows": [
+      {
+        "q": "Berapa sudut bentuk ini?",
+        "a": "0",
+        "opts": [
+          "0",
+          "1",
+          "2"
+        ],
+        "v": "●"
+      },
+      {
+        "q": "Berapa sudut bentuk ini?",
+        "a": "3",
+        "opts": [
+          "3",
+          "0",
+          "1"
+        ],
+        "v": "▲"
+      },
+      {
+        "q": "Berapa sudut bentuk ini?",
+        "a": "4",
+        "opts": [
+          "4",
+          "0",
+          "1"
+        ],
+        "v": "■"
+      },
+      {
+        "q": "Berapa sudut bentuk ini?",
+        "a": "4",
+        "opts": [
+          "4",
+          "0",
+          "1"
+        ],
+        "v": "▬"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Besar dan Kecil",
+    "desc": "Membedakan ukuran benda sejenis.",
+    "icon": "🐘",
+    "rows": [
+      {
+        "q": "Mana biasanya lebih besar?",
+        "a": "gajah",
+        "opts": [
+          "gajah",
+          "tikus",
+          "semut"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana biasanya lebih kecil?",
+        "a": "kancing baju",
+        "opts": [
+          "kancing baju",
+          "lemari",
+          "mobil"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana biasanya lebih besar?",
+        "a": "bus",
+        "opts": [
+          "bus",
+          "sepatu",
+          "gelas"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana biasanya lebih kecil?",
+        "a": "biji kacang",
+        "opts": [
+          "biji kacang",
+          "meja",
+          "pintu"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Panjang dan Pendek",
+    "desc": "Bandingkan panjang.",
+    "icon": "📏",
+    "rows": [
+      {
+        "q": "Mana biasanya lebih panjang?",
+        "a": "bus",
+        "opts": [
+          "bus",
+          "pensil",
+          "sendok"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana biasanya lebih pendek?",
+        "a": "penghapus",
+        "opts": [
+          "penghapus",
+          "kasur",
+          "tali jemuran"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana lebih panjang?",
+        "a": "pita 8 langkah",
+        "opts": [
+          "pita 8 langkah",
+          "pita 2 langkah",
+          "pita 1 langkah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana lebih pendek?",
+        "a": "pita 2 jengkal",
+        "opts": [
+          "pita 2 jengkal",
+          "pita 5 jengkal",
+          "pita 6 jengkal"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Posisi Atas Bawah",
+    "desc": "Kenali posisi relatif.",
+    "icon": "⬆️",
+    "rows": [
+      {
+        "q": "Burung terbang di atas pohon. Di mana burung?",
+        "a": "di atas",
+        "opts": [
+          "di atas",
+          "di bawah",
+          "di dalam"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bola di bawah meja. Di mana bola?",
+        "a": "di bawah",
+        "opts": [
+          "di bawah",
+          "di atas",
+          "di samping"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Buku diletakkan di atas meja. Di mana buku?",
+        "a": "di atas",
+        "opts": [
+          "di atas",
+          "di bawah",
+          "di luar"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kucing tidur di bawah kursi. Di mana kucing?",
+        "a": "di bawah",
+        "opts": [
+          "di bawah",
+          "di atas",
+          "di belakang"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Dalam dan Luar",
+    "desc": "Kenali posisi di dalam atau di luar.",
+    "icon": "📦",
+    "rows": [
+      {
+        "q": "Apel masuk ke keranjang. Di mana apel?",
+        "a": "di dalam",
+        "opts": [
+          "di dalam",
+          "di luar",
+          "di atas"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sepatu diletakkan di luar kotak. Di mana sepatu?",
+        "a": "di luar",
+        "opts": [
+          "di luar",
+          "di dalam",
+          "di bawah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Air dituangkan ke gelas. Di mana air?",
+        "a": "di dalam",
+        "opts": [
+          "di dalam",
+          "di luar",
+          "di belakang"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bola keluar dari tas. Di mana bola sekarang?",
+        "a": "di luar",
+        "opts": [
+          "di luar",
+          "di dalam",
+          "di atas"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Arah Panah",
+    "desc": "Kenali arah visual.",
+    "icon": "🧭",
+    "rows": [
+      {
+        "q": "Panah menunjuk ke mana?",
+        "a": "atas",
+        "opts": [
+          "atas",
+          "bawah",
+          "kiri"
+        ],
+        "v": "↑"
+      },
+      {
+        "q": "Panah menunjuk ke mana?",
+        "a": "bawah",
+        "opts": [
+          "bawah",
+          "atas",
+          "kiri"
+        ],
+        "v": "↓"
+      },
+      {
+        "q": "Panah menunjuk ke mana?",
+        "a": "kiri",
+        "opts": [
+          "kiri",
+          "atas",
+          "bawah"
+        ],
+        "v": "←"
+      },
+      {
+        "q": "Panah menunjuk ke mana?",
+        "a": "kanan",
+        "opts": [
+          "kanan",
+          "atas",
+          "bawah"
+        ],
+        "v": "→"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Bentuk & Ruang",
+    "title": "Bangun Ruang",
+    "desc": "Kenali bentuk tiga dimensi melalui benda.",
+    "icon": "🎲",
+    "rows": [
+      {
+        "q": "Dadu mirip bangun apa?",
+        "a": "kubus",
+        "opts": [
+          "kubus",
+          "bola",
+          "kerucut"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bola sepak mirip bangun apa?",
+        "a": "bola",
+        "opts": [
+          "bola",
+          "kubus",
+          "tabung"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kaleng susu mirip bangun apa?",
+        "a": "tabung",
+        "opts": [
+          "tabung",
+          "bola",
+          "kubus"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Topi ulang tahun runcing mirip?",
+        "a": "kerucut",
+        "opts": [
+          "kerucut",
+          "bola",
+          "kubus"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Memory Buah",
+    "desc": "Balik kartu, cari pasangan buah.",
+    "icon": "🍉",
+    "rows": [
+      "🍎",
+      "🍌",
+      "🍇",
+      "🍊"
+    ],
+    "mode": "memory"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Memory Hewan",
+    "desc": "Ingat lokasi pasangan hewan.",
+    "icon": "🐱",
+    "rows": [
+      "🐱",
+      "🐶",
+      "🐸",
+      "🐰"
+    ],
+    "mode": "memory"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Memory Bentuk",
+    "desc": "Cari pasangan bentuk yang sama.",
+    "icon": "🔶",
+    "rows": [
+      "●",
+      "■",
+      "▲",
+      "◆"
+    ],
+    "mode": "memory"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Memory Benda Sekolah",
+    "desc": "Pasangkan gambar alat sekolah.",
+    "icon": "🎒",
+    "rows": [
+      "📚",
+      "✏️",
+      "🎒",
+      "✂️"
+    ],
+    "mode": "memory"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Mana yang Berbeda?",
+    "desc": "Cari satu benda yang tidak sekelompok.",
+    "icon": "🕵️",
+    "rows": [
+      {
+        "q": "Mana bukan buah?",
+        "a": "sepatu",
+        "opts": [
+          "sepatu",
+          "apel",
+          "pisang"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana bukan hewan?",
+        "a": "pensil",
+        "opts": [
+          "pensil",
+          "kucing",
+          "ikan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana bukan pakaian?",
+        "a": "buku",
+        "opts": [
+          "buku",
+          "baju",
+          "celana"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana bukan alat makan?",
+        "a": "payung",
+        "opts": [
+          "payung",
+          "sendok",
+          "piring"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Kelompokkan Benda",
+    "desc": "Pilih kelompok yang tepat.",
+    "icon": "🗃️",
+    "rows": [
+      {
+        "q": "Pisang termasuk kelompok?",
+        "a": "buah",
+        "opts": [
+          "buah",
+          "alat tulis",
+          "kendaraan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sepatu termasuk kelompok?",
+        "a": "pakaian dan alas kaki",
+        "opts": [
+          "pakaian dan alas kaki",
+          "buah",
+          "hewan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sepeda termasuk kelompok?",
+        "a": "kendaraan",
+        "opts": [
+          "kendaraan",
+          "hewan",
+          "makanan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Pensil termasuk kelompok?",
+        "a": "alat tulis",
+        "opts": [
+          "alat tulis",
+          "buah",
+          "alat makan"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Pasangan Serasi",
+    "desc": "Cocokkan benda yang biasa digunakan bersama.",
+    "icon": "🧦",
+    "rows": [
+      {
+        "q": "Sepatu biasanya dipakai bersama?",
+        "a": "kaus kaki",
+        "opts": [
+          "kaus kaki",
+          "piring",
+          "topi"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sikat gigi biasa digunakan bersama?",
+        "a": "pasta gigi",
+        "opts": [
+          "pasta gigi",
+          "pensil",
+          "sabun cuci piring"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Piring biasa digunakan bersama?",
+        "a": "sendok",
+        "opts": [
+          "sendok",
+          "sepatu",
+          "sisir"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kunci digunakan untuk membuka?",
+        "a": "gembok",
+        "opts": [
+          "gembok",
+          "gelas",
+          "buku"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Pola Benda",
+    "desc": "Temukan lanjutan urutan gambar.",
+    "icon": "🧱",
+    "rows": [
+      {
+        "q": "Apa berikutnya?",
+        "a": "🍎",
+        "opts": [
+          "🍎",
+          "🍌",
+          "🍇"
+        ],
+        "v": "🍎 🍌 🍎 🍌 ?"
+      },
+      {
+        "q": "Apa berikutnya?",
+        "a": "🐶",
+        "opts": [
+          "🐶",
+          "🐱",
+          "🐟"
+        ],
+        "v": "🐶 🐱 🐶 🐱 ?"
+      },
+      {
+        "q": "Apa berikutnya?",
+        "a": "⭐",
+        "opts": [
+          "⭐",
+          "🌙",
+          "🌼"
+        ],
+        "v": "⭐ 🌙 ⭐ 🌙 ?"
+      },
+      {
+        "q": "Apa berikutnya?",
+        "a": "📚",
+        "opts": [
+          "📚",
+          "✏️",
+          "🎒"
+        ],
+        "v": "📚 ✏️ 📚 ✏️ ?"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Urutan Kegiatan",
+    "desc": "Kenali langkah yang mendahului.",
+    "icon": "🪜",
+    "rows": [
+      {
+        "q": "Sebelum makan biasanya kita?",
+        "a": "cuci tangan",
+        "opts": [
+          "cuci tangan",
+          "tidur",
+          "pakai sepatu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sebelum memakai sepatu, kita memakai?",
+        "a": "kaus kaki",
+        "opts": [
+          "kaus kaki",
+          "topi",
+          "sarung tangan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sebelum menyiram tanaman, isi apa?",
+        "a": "alat penyiram",
+        "opts": [
+          "alat penyiram",
+          "tas sekolah",
+          "kotak pensil"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sebelum menggosok gigi, beri sikat?",
+        "a": "pasta gigi",
+        "opts": [
+          "pasta gigi",
+          "lem",
+          "cat"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Logika & Ingatan",
+    "title": "Tebak Benda dari Petunjuk",
+    "desc": "Gunakan dua petunjuk untuk menebak benda.",
+    "icon": "🔎",
+    "rows": [
+      {
+        "q": "Bulat, bisa ditendang. Apakah itu?",
+        "a": "bola",
+        "opts": [
+          "bola",
+          "buku",
+          "piring"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Punya halaman, bisa dibaca. Apakah itu?",
+        "a": "buku",
+        "opts": [
+          "buku",
+          "sepatu",
+          "gelas"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Menyala saat gelap, memberi cahaya. Apakah itu?",
+        "a": "lampu",
+        "opts": [
+          "lampu",
+          "kursi",
+          "sapu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Punya dua roda dan dikayuh. Apakah itu?",
+        "a": "sepeda",
+        "opts": [
+          "sepeda",
+          "bus",
+          "perahu"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Hewan di Air",
+    "desc": "Kenali hewan yang hidup di air.",
+    "icon": "🐠",
+    "rows": [
+      {
+        "q": "Mana hewan air?",
+        "a": "ikan",
+        "opts": [
+          "ikan",
+          "ayam",
+          "kucing"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana hidup di laut?",
+        "a": "gurita",
+        "opts": [
+          "gurita",
+          "sapi",
+          "kambing"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana hidup di kolam?",
+        "a": "ikan mas",
+        "opts": [
+          "ikan mas",
+          "ayam",
+          "kelinci"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana hidup di sungai?",
+        "a": "ikan nila",
+        "opts": [
+          "ikan nila",
+          "kucing",
+          "kuda"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Hewan di Darat",
+    "desc": "Kenali hewan darat.",
+    "icon": "🐄",
+    "rows": [
+      {
+        "q": "Mana hewan darat?",
+        "a": "gajah",
+        "opts": [
+          "gajah",
+          "gurita",
+          "ikan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana biasanya berjalan di darat?",
+        "a": "kuda",
+        "opts": [
+          "kuda",
+          "ikan hiu",
+          "ubur-ubur"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana hewan ternak darat?",
+        "a": "sapi",
+        "opts": [
+          "sapi",
+          "ikan mas",
+          "bintang laut"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana biasanya ada di kebun dan melompat?",
+        "a": "kelinci",
+        "opts": [
+          "kelinci",
+          "gurita",
+          "ikan tuna"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Suara Hewan",
+    "desc": "Cocokkan hewan dan suara yang dikenal.",
+    "icon": "🐔",
+    "rows": [
+      {
+        "q": "Hewan yang mengeong?",
+        "a": "kucing",
+        "opts": [
+          "kucing",
+          "ayam",
+          "sapi"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Hewan yang menggonggong?",
+        "a": "anjing",
+        "opts": [
+          "anjing",
+          "bebek",
+          "ikan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Hewan yang berkokok?",
+        "a": "ayam jantan",
+        "opts": [
+          "ayam jantan",
+          "kambing",
+          "kucing"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Hewan yang menguak?",
+        "a": "sapi",
+        "opts": [
+          "sapi",
+          "burung",
+          "kucing"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Anak dan Induk Hewan",
+    "desc": "Kenali pasangan anak dan induk.",
+    "icon": "🐣",
+    "rows": [
+      {
+        "q": "Anak ayam tumbuh menjadi?",
+        "a": "ayam",
+        "opts": [
+          "ayam",
+          "bebek",
+          "kucing"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Anak sapi tumbuh menjadi?",
+        "a": "sapi",
+        "opts": [
+          "sapi",
+          "kuda",
+          "kelinci"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Anak kucing tumbuh menjadi?",
+        "a": "kucing",
+        "opts": [
+          "kucing",
+          "ayam",
+          "ikan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Anak bebek tumbuh menjadi?",
+        "a": "bebek",
+        "opts": [
+          "bebek",
+          "kambing",
+          "sapi"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Bagian Tanaman",
+    "desc": "Kenali akar, batang, daun, bunga.",
+    "icon": "🌱",
+    "rows": [
+      {
+        "q": "Bagian tanaman yang menyerap air dari tanah?",
+        "a": "akar",
+        "opts": [
+          "akar",
+          "bunga",
+          "buah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bagian hijau tempat tanaman membuat makanan?",
+        "a": "daun",
+        "opts": [
+          "daun",
+          "batu",
+          "tanah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bagian yang menyangga tanaman?",
+        "a": "batang",
+        "opts": [
+          "batang",
+          "kelopak",
+          "buah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bagian tanaman yang sering berwarna cerah?",
+        "a": "bunga",
+        "opts": [
+          "bunga",
+          "akar",
+          "tanah"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Merawat Tanaman",
+    "desc": "Pilih tindakan ramah tanaman.",
+    "icon": "🪴",
+    "rows": [
+      {
+        "q": "Tanaman layu dan tanah kering. Apa yang baik?",
+        "a": "siram secukupnya",
+        "opts": [
+          "siram secukupnya",
+          "injak",
+          "cabut paksa"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Tanaman butuh sinar. Letakkan di?",
+        "a": "tempat sesuai kebutuhan cahaya",
+        "opts": [
+          "tempat sesuai kebutuhan cahaya",
+          "lemari gelap terus",
+          "kardus tertutup"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Daun sehat. Apa tindakan baik?",
+        "a": "rawat",
+        "opts": [
+          "rawat",
+          "sobek",
+          "buang"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Melihat bunga di taman. Apa yang baik?",
+        "a": "amati tanpa merusak",
+        "opts": [
+          "amati tanpa merusak",
+          "petik semua",
+          "injak"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Kenali Cuaca",
+    "desc": "Kenali cuaca dari gambar.",
+    "icon": "🌦️",
+    "rows": [
+      {
+        "q": "Cuaca apa ini?",
+        "a": "cerah",
+        "opts": [
+          "cerah",
+          "hujan",
+          "berawan"
+        ],
+        "v": "☀️"
+      },
+      {
+        "q": "Cuaca apa ini?",
+        "a": "hujan",
+        "opts": [
+          "hujan",
+          "cerah",
+          "berawan"
+        ],
+        "v": "🌧️"
+      },
+      {
+        "q": "Cuaca apa ini?",
+        "a": "berawan",
+        "opts": [
+          "berawan",
+          "cerah",
+          "hujan"
+        ],
+        "v": "☁️"
+      },
+      {
+        "q": "Cuaca apa ini?",
+        "a": "berangin",
+        "opts": [
+          "berangin",
+          "cerah",
+          "hujan"
+        ],
+        "v": "💨"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Siang dan Malam",
+    "desc": "Kenali perbedaan waktu.",
+    "icon": "🌙",
+    "rows": [
+      {
+        "q": "Matahari biasanya terlihat pada?",
+        "a": "siang",
+        "opts": [
+          "siang",
+          "malam gelap",
+          "waktu tidur tengah malam"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bintang sering terlihat pada?",
+        "a": "malam",
+        "opts": [
+          "malam",
+          "siang cerah",
+          "pagi terang"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sarapan umumnya pada?",
+        "a": "pagi",
+        "opts": [
+          "pagi",
+          "tengah malam",
+          "sore"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Setelah malam, matahari terbit pada?",
+        "a": "pagi",
+        "opts": [
+          "pagi",
+          "tengah malam",
+          "malam"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Benda Alami dan Buatan",
+    "desc": "Bedakan benda alam dengan buatan manusia.",
+    "icon": "🪨",
+    "rows": [
+      {
+        "q": "Mana benda alami?",
+        "a": "batu",
+        "opts": [
+          "batu",
+          "kursi plastik",
+          "mobil"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana benda buatan?",
+        "a": "meja",
+        "opts": [
+          "meja",
+          "daun",
+          "awan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana tumbuh di alam?",
+        "a": "pohon",
+        "opts": [
+          "pohon",
+          "sepeda",
+          "piring"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana dibuat manusia?",
+        "a": "buku",
+        "opts": [
+          "buku",
+          "matahari",
+          "sungai"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Alam & Sains",
+    "title": "Jaga Bumi",
+    "desc": "Pilih kebiasaan menjaga lingkungan.",
+    "icon": "🌎",
+    "rows": [
+      {
+        "q": "Sampah plastik dibuang ke?",
+        "a": "tempat sampah sesuai jenis",
+        "opts": [
+          "tempat sampah sesuai jenis",
+          "sungai",
+          "jalan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Ketika keran tidak dipakai?",
+        "a": "tutup",
+        "opts": [
+          "tutup",
+          "biarkan terbuka",
+          "rusak"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kertas masih kosong di sisi belakang. Bisa?",
+        "a": "gunakan kembali",
+        "opts": [
+          "gunakan kembali",
+          "buang ke sungai",
+          "sobek semua"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Melihat taman bersih. Apa sikap baik?",
+        "a": "jaga kebersihan",
+        "opts": [
+          "jaga kebersihan",
+          "buang sampah",
+          "injak bunga"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Cuci Tangan",
+    "desc": "Kenali kebiasaan menjaga kebersihan tangan.",
+    "icon": "🧼",
+    "rows": [
+      {
+        "q": "Mencuci tangan memakai?",
+        "a": "sabun dan air mengalir",
+        "opts": [
+          "sabun dan air mengalir",
+          "cat",
+          "tepung"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sebelum makan sebaiknya?",
+        "a": "cuci tangan",
+        "opts": [
+          "cuci tangan",
+          "pegang sampah",
+          "langsung makan dengan tangan kotor"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Setelah bermain tanah?",
+        "a": "cuci tangan",
+        "opts": [
+          "cuci tangan",
+          "usap baju",
+          "usap wajah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Setelah mencuci tangan?",
+        "a": "keringkan dengan bersih",
+        "opts": [
+          "keringkan dengan bersih",
+          "pegang sampah",
+          "usap lantai"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Gigi Bersih",
+    "desc": "Kenali cara merawat gigi.",
+    "icon": "🪥",
+    "rows": [
+      {
+        "q": "Untuk membersihkan gigi gunakan?",
+        "a": "sikat gigi",
+        "opts": [
+          "sikat gigi",
+          "sisir",
+          "sendok"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kapan baik menyikat gigi?",
+        "a": "pagi dan sebelum tidur",
+        "opts": [
+          "pagi dan sebelum tidur",
+          "hanya saat sakit",
+          "sekali sebulan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Berapa banyak pasta gigi untuk anak 4–6 tahun?",
+        "a": "seukuran kacang polong",
+        "opts": [
+          "seukuran kacang polong",
+          "penuhi seluruh sikat",
+          "satu sendok makan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Setelah menyikat gigi?",
+        "a": "ludahkan sisa pasta",
+        "opts": [
+          "ludahkan sisa pasta",
+          "telan pasta",
+          "makan pasta"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Pilih Makanan Beragam",
+    "desc": "Kenali makanan dan minuman sehari-hari.",
+    "icon": "🥗",
+    "rows": [
+      {
+        "q": "Saat haus pilih?",
+        "a": "air putih",
+        "opts": [
+          "air putih",
+          "saus",
+          "minyak"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana sayur?",
+        "a": "wortel",
+        "opts": [
+          "wortel",
+          "dasi",
+          "sepeda"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana makanan sumber protein?",
+        "a": "telur",
+        "opts": [
+          "telur",
+          "batu",
+          "sabun"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mana buah?",
+        "a": "pisang",
+        "opts": [
+          "pisang",
+          "pensil",
+          "sepatu"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Berpakaian Mandiri",
+    "desc": "Pilih pakaian sesuai fungsi.",
+    "icon": "👕",
+    "rows": [
+      {
+        "q": "Untuk menutup kaki saat berjalan?",
+        "a": "sepatu",
+        "opts": [
+          "sepatu",
+          "topi",
+          "sarung tangan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Ketika hujan deras saat di luar?",
+        "a": "jas hujan",
+        "opts": [
+          "jas hujan",
+          "baju renang saja",
+          "tidak perlu apa-apa"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Untuk melindungi kepala dari terik?",
+        "a": "topi",
+        "opts": [
+          "topi",
+          "kaus kaki",
+          "sepatu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sesudah ganti baju kotor?",
+        "a": "masukkan ke tempat pakaian kotor",
+        "opts": [
+          "masukkan ke tempat pakaian kotor",
+          "lempar ke jalan",
+          "taruh di piring"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Rapikan Mainan",
+    "desc": "Kenali kebiasaan membereskan alat.",
+    "icon": "🧸",
+    "rows": [
+      {
+        "q": "Selesai bermain balok?",
+        "a": "masukkan ke kotak",
+        "opts": [
+          "masukkan ke kotak",
+          "tinggalkan di lantai",
+          "lempar ke jendela"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Temukan buku berserakan?",
+        "a": "susun di rak",
+        "opts": [
+          "susun di rak",
+          "injak",
+          "sobek"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Puzzle selesai dimainkan?",
+        "a": "simpan keping lengkap",
+        "opts": [
+          "simpan keping lengkap",
+          "buang keping",
+          "tinggal di jalan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mainan rusak tajam?",
+        "a": "beri tahu orang dewasa",
+        "opts": [
+          "beri tahu orang dewasa",
+          "pegang bagian tajam",
+          "sembunyikan"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Aman di Jalan",
+    "desc": "Kenali keselamatan bersama orang dewasa.",
+    "icon": "🚦",
+    "rows": [
+      {
+        "q": "Lampu merah untuk kendaraan artinya?",
+        "a": "berhenti",
+        "opts": [
+          "berhenti",
+          "tambah cepat",
+          "belok sembarang"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Menyeberang jalan perlu?",
+        "a": "pendamping dan tempat penyeberangan aman",
+        "opts": [
+          "pendamping dan tempat penyeberangan aman",
+          "berlari sendiri",
+          "tutup mata"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Naik sepeda sebaiknya pakai?",
+        "a": "helm",
+        "opts": [
+          "helm",
+          "sandal di tangan",
+          "topi kertas"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bermain bola di dekat jalan raya?",
+        "a": "pilih tempat bermain aman",
+        "opts": [
+          "pilih tempat bermain aman",
+          "kejar ke jalan",
+          "tidur di jalan"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Aman di Rumah",
+    "desc": "Kenali benda yang perlu bantuan orang dewasa.",
+    "icon": "🏡",
+    "rows": [
+      {
+        "q": "Pisau tajam digunakan?",
+        "a": "oleh orang dewasa",
+        "opts": [
+          "oleh orang dewasa",
+          "untuk main sendiri",
+          "untuk lempar"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Stopkontak listrik?",
+        "a": "jangan disentuh",
+        "opts": [
+          "jangan disentuh",
+          "masukkan benda",
+          "sirami"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Cairan pembersih?",
+        "a": "jauhkan dari anak",
+        "opts": [
+          "jauhkan dari anak",
+          "diminum",
+          "dibuat mainan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Melihat air panas di panci?",
+        "a": "minta orang dewasa membantu",
+        "opts": [
+          "minta orang dewasa membantu",
+          "sentuh sendiri",
+          "tuang ke teman"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Kenali Bagian Tubuh",
+    "desc": "Cocokkan fungsi pancaindra.",
+    "icon": "👁️",
+    "rows": [
+      {
+        "q": "Untuk melihat gunakan?",
+        "a": "mata",
+        "opts": [
+          "mata",
+          "telinga",
+          "kaki"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Untuk mendengar gunakan?",
+        "a": "telinga",
+        "opts": [
+          "telinga",
+          "hidung",
+          "lutut"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Untuk mencium gunakan?",
+        "a": "hidung",
+        "opts": [
+          "hidung",
+          "tangan",
+          "mata"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Untuk mengecap gunakan?",
+        "a": "lidah",
+        "opts": [
+          "lidah",
+          "rambut",
+          "telinga"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Istirahat dan Gerak",
+    "desc": "Pilih kebiasaan sehat.",
+    "icon": "🏃",
+    "rows": [
+      {
+        "q": "Saat lelah setelah bermain?",
+        "a": "istirahat",
+        "opts": [
+          "istirahat",
+          "paksa terus",
+          "dorong teman"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Setelah berkeringat banyak?",
+        "a": "minum air dan beristirahat",
+        "opts": [
+          "minum air dan beristirahat",
+          "jangan minum",
+          "minum sabun"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Jika sakit atau terluka?",
+        "a": "beri tahu orang dewasa terpercaya",
+        "opts": [
+          "beri tahu orang dewasa terpercaya",
+          "sembunyikan",
+          "terus bermain paksa"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Sebelum tidur?",
+        "a": "tenangkan diri",
+        "opts": [
+          "tenangkan diri",
+          "main terus sepanjang malam",
+          "minum cat"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Kecakapan Hidup",
+    "title": "Meminta Bantuan",
+    "desc": "Kenali kapan mencari bantuan.",
+    "icon": "🤝",
+    "rows": [
+      {
+        "q": "Mainan tertinggal di tempat tinggi?",
+        "a": "minta bantuan",
+        "opts": [
+          "minta bantuan",
+          "panjat lemari sendiri",
+          "lempar batu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Tersesat di tempat ramai?",
+        "a": "minta bantuan petugas atau orang dewasa terpercaya",
+        "opts": [
+          "minta bantuan petugas atau orang dewasa terpercaya",
+          "pergi bersama orang asing",
+          "lari ke jalan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kesulitan membuka botol?",
+        "a": "minta bantuan dengan sopan",
+        "opts": [
+          "minta bantuan dengan sopan",
+          "gigit tutup",
+          "pecahkan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman terjatuh dan menangis?",
+        "a": "panggil guru",
+        "opts": [
+          "panggil guru",
+          "tinggalkan",
+          "tertawakan"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Wajah Emosi",
+    "desc": "Kenali ekspresi dasar; wajah tidak selalu memastikan perasaan.",
+    "icon": "😊",
+    "rows": [
+      {
+        "q": "Wajah ini menggambarkan emosi apa?",
+        "a": "senang",
+        "opts": [
+          "senang",
+          "sedih",
+          "marah"
+        ],
+        "v": "😊"
+      },
+      {
+        "q": "Wajah ini menggambarkan emosi apa?",
+        "a": "sedih",
+        "opts": [
+          "sedih",
+          "senang",
+          "marah"
+        ],
+        "v": "😢"
+      },
+      {
+        "q": "Wajah ini menggambarkan emosi apa?",
+        "a": "marah",
+        "opts": [
+          "marah",
+          "senang",
+          "sedih"
+        ],
+        "v": "😠"
+      },
+      {
+        "q": "Wajah ini menggambarkan emosi apa?",
+        "a": "terkejut",
+        "opts": [
+          "terkejut",
+          "senang",
+          "sedih"
+        ],
+        "v": "😮"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Saat Sedih",
+    "desc": "Latih cara meminta dukungan.",
+    "icon": "💙",
+    "rows": [
+      {
+        "q": "Teman sedih kehilangan mainan. Apa sikap baik?",
+        "a": "tanya dan tawarkan bantuan",
+        "opts": [
+          "tanya dan tawarkan bantuan",
+          "tertawakan",
+          "marahi"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kamu sedih. Apa yang boleh dilakukan?",
+        "a": "cerita kepada pendamping",
+        "opts": [
+          "cerita kepada pendamping",
+          "sembunyikan selalu",
+          "pukul teman"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman ingin sendiri sejenak. Apa sikapmu?",
+        "a": "hargai dan tanyakan bila perlu bantuan",
+        "opts": [
+          "hargai dan tanyakan bila perlu bantuan",
+          "paksa bicara",
+          "ejek"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mainan kesayangan rusak. Apa yang baik?",
+        "a": "minta bantuan dengan tenang",
+        "opts": [
+          "minta bantuan dengan tenang",
+          "rusak mainan lain",
+          "dorong teman"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Menunggu Giliran",
+    "desc": "Latih berbagi kesempatan.",
+    "icon": "⏳",
+    "rows": [
+      {
+        "q": "Teman sedang memakai ayunan. Apa yang dilakukan?",
+        "a": "tunggu giliran",
+        "opts": [
+          "tunggu giliran",
+          "tarik teman",
+          "dorong"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Ada antrean minum. Apa yang baik?",
+        "a": "ikut antre",
+        "opts": [
+          "ikut antre",
+          "serobot",
+          "marah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bermain ular tangga. Setelah giliranmu?",
+        "a": "beri teman giliran",
+        "opts": [
+          "beri teman giliran",
+          "ambil semua dadu",
+          "tutup permainan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman sedang bicara. Apa yang baik?",
+        "a": "dengarkan dahulu",
+        "opts": [
+          "dengarkan dahulu",
+          "potong pembicaraan",
+          "teriaki"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Kata Ajaib",
+    "desc": "Latih maaf, tolong, dan terima kasih.",
+    "icon": "✨",
+    "rows": [
+      {
+        "q": "Saat perlu bantuan?",
+        "a": "tolong",
+        "opts": [
+          "tolong",
+          "pergi",
+          "diam"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman memberikan buku?",
+        "a": "terima kasih",
+        "opts": [
+          "terima kasih",
+          "ambil lagi",
+          "marah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Tidak sengaja membuat teman tersandung?",
+        "a": "maaf dan pastikan ia baik",
+        "opts": [
+          "maaf dan pastikan ia baik",
+          "lari",
+          "tertawakan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Melewati orang yang duduk?",
+        "a": "permisi",
+        "opts": [
+          "permisi",
+          "dorong",
+          "berteriak"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Tenangkan Diri",
+    "desc": "Pilih strategi menenangkan emosi.",
+    "icon": "🌿",
+    "rows": [
+      {
+        "q": "Saat merasa marah, coba?",
+        "a": "tarik napas pelan",
+        "opts": [
+          "tarik napas pelan",
+          "lempar mainan",
+          "pukul"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Saat permainan sulit?",
+        "a": "istirahat sebentar dan coba lagi",
+        "opts": [
+          "istirahat sebentar dan coba lagi",
+          "rusak alat",
+          "ejek teman"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Merasa gelisah sebelum tampil?",
+        "a": "minta dukungan pendamping",
+        "opts": [
+          "minta dukungan pendamping",
+          "pukul diri",
+          "sembunyi tanpa kabar"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman mengambil barangmu?",
+        "a": "katakan perasaan dan minta kembali dengan sopan",
+        "opts": [
+          "katakan perasaan dan minta kembali dengan sopan",
+          "gigit",
+          "tendang"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Bermain Bersama",
+    "desc": "Latih kerja sama.",
+    "icon": "🧑‍🤝‍🧑",
+    "rows": [
+      {
+        "q": "Membangun menara dengan teman?",
+        "a": "bagi tugas",
+        "opts": [
+          "bagi tugas",
+          "robohkan karya",
+          "ambil semua balok"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman punya ide berbeda?",
+        "a": "dengarkan",
+        "opts": [
+          "dengarkan",
+          "abaikan",
+          "marah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Ingin bermain dengan kelompok?",
+        "a": "tanya boleh ikut",
+        "opts": [
+          "tanya boleh ikut",
+          "rebut permainan",
+          "ganggu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Permainan selesai?",
+        "a": "bereskan bersama",
+        "opts": [
+          "bereskan bersama",
+          "tinggal saja",
+          "lempar"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Hormati Perbedaan",
+    "desc": "Kenali bahwa teman memiliki kebutuhan dan minat berbeda.",
+    "icon": "🌈",
+    "rows": [
+      {
+        "q": "Teman suka warna yang berbeda?",
+        "a": "hargai",
+        "opts": [
+          "hargai",
+          "ejek",
+          "paksa"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman membutuhkan waktu lebih lama?",
+        "a": "beri kesempatan",
+        "opts": [
+          "beri kesempatan",
+          "tertawakan",
+          "rebut"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman punya makanan berbeda?",
+        "a": "hormati pilihan",
+        "opts": [
+          "hormati pilihan",
+          "ejek",
+          "buang makanannya"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kelompok beragam. Boleh bermain bersama?",
+        "a": "boleh",
+        "opts": [
+          "boleh",
+          "hanya yang sama",
+          "tidak boleh"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Jujur dan Bertanggung Jawab",
+    "desc": "Pilih tindakan jujur pada situasi sehari-hari.",
+    "icon": "💛",
+    "rows": [
+      {
+        "q": "Tidak sengaja menumpahkan air?",
+        "a": "katakan dan bantu bersihkan",
+        "opts": [
+          "katakan dan bantu bersihkan",
+          "salahkan teman",
+          "sembunyikan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Menemukan pensil milik teman?",
+        "a": "kembalikan",
+        "opts": [
+          "kembalikan",
+          "simpan diam-diam",
+          "rusak"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Lupa membawa alat?",
+        "a": "katakan kepada guru",
+        "opts": [
+          "katakan kepada guru",
+          "ambil diam-diam milik orang",
+          "berbohong"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Mainan rusak karena kamu?",
+        "a": "ceritakan kepada pendamping",
+        "opts": [
+          "ceritakan kepada pendamping",
+          "sembunyikan",
+          "salahkan adik"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Batas Tubuh Aman",
+    "desc": "Latih pilihan aman ketika merasa tidak nyaman.",
+    "icon": "🛡️",
+    "rows": [
+      {
+        "q": "Jika sentuhan membuatmu tidak nyaman?",
+        "a": "katakan tidak dan cari bantuan orang terpercaya",
+        "opts": [
+          "katakan tidak dan cari bantuan orang terpercaya",
+          "selalu diam",
+          "anggap harus mau"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Orang lain ingin memeluk, kamu tidak mau?",
+        "a": "boleh menolak sopan",
+        "opts": [
+          "boleh menolak sopan",
+          "harus selalu mau",
+          "dorong teman"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Diminta menyimpan rahasia yang membuat takut?",
+        "a": "cerita pada orang dewasa terpercaya",
+        "opts": [
+          "cerita pada orang dewasa terpercaya",
+          "jangan pernah cerita",
+          "pergi sendiri"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Jika teman menolak dipeluk?",
+        "a": "hargai",
+        "opts": [
+          "hargai",
+          "paksa",
+          "ejek"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Sosial & Emosi",
+    "title": "Bersikap Peduli",
+    "desc": "Latih perilaku membantu dan empati.",
+    "icon": "❤️",
+    "rows": [
+      {
+        "q": "Teman jatuh. Apa yang baik?",
+        "a": "panggil pendamping dan tanyakan kondisi",
+        "opts": [
+          "panggil pendamping dan tanyakan kondisi",
+          "tertawakan",
+          "dorong"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman belum punya alat gambar?",
+        "a": "tawarkan berbagi jika boleh",
+        "opts": [
+          "tawarkan berbagi jika boleh",
+          "ambil alatnya",
+          "ejek"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Melihat sampah di lantai dan aman diambil?",
+        "a": "buang ke tempat sampah",
+        "opts": [
+          "buang ke tempat sampah",
+          "tendang ke teman",
+          "biarkan selalu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman terlihat bingung?",
+        "a": "tanya apakah perlu bantuan",
+        "opts": [
+          "tanya apakah perlu bantuan",
+          "marahi",
+          "sembunyikan petunjuk"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Kendaraan Darat",
+    "desc": "Kenali kendaraan di jalan.",
+    "icon": "🚗",
+    "rows": [
+      {
+        "q": "Kendaraan apa ini?",
+        "a": "mobil",
+        "opts": [
+          "mobil",
+          "bus",
+          "sepeda"
+        ],
+        "v": "🚗"
+      },
+      {
+        "q": "Kendaraan apa ini?",
+        "a": "bus",
+        "opts": [
+          "bus",
+          "mobil",
+          "sepeda"
+        ],
+        "v": "🚌"
+      },
+      {
+        "q": "Kendaraan apa ini?",
+        "a": "sepeda",
+        "opts": [
+          "sepeda",
+          "mobil",
+          "bus"
+        ],
+        "v": "🚲"
+      },
+      {
+        "q": "Kendaraan apa ini?",
+        "a": "kereta",
+        "opts": [
+          "kereta",
+          "mobil",
+          "bus"
+        ],
+        "v": "🚂"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Kendaraan Air dan Udara",
+    "desc": "Cocokkan kendaraan dengan tempat bergerak.",
+    "icon": "✈️",
+    "rows": [
+      {
+        "q": "Pesawat bergerak terutama di?",
+        "a": "udara",
+        "opts": [
+          "udara",
+          "air",
+          "bawah tanah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Perahu bergerak di?",
+        "a": "air",
+        "opts": [
+          "air",
+          "udara",
+          "jalan raya"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Helikopter bergerak di?",
+        "a": "udara",
+        "opts": [
+          "udara",
+          "rel",
+          "air"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kapal bergerak di?",
+        "a": "air",
+        "opts": [
+          "air",
+          "jalan raya",
+          "rel"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Profesi di Sekitar",
+    "desc": "Kenali peran pekerjaan.",
+    "icon": "👩‍🏫",
+    "rows": [
+      {
+        "q": "Siapa membantu murid belajar?",
+        "a": "guru",
+        "opts": [
+          "guru",
+          "nelayan",
+          "pemadam"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Siapa membantu menjaga kesehatan pasien?",
+        "a": "tenaga kesehatan",
+        "opts": [
+          "tenaga kesehatan",
+          "petani",
+          "tukang kayu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Siapa menanam padi?",
+        "a": "petani",
+        "opts": [
+          "petani",
+          "pilot",
+          "penjahit"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Siapa memadamkan kebakaran?",
+        "a": "pemadam kebakaran",
+        "opts": [
+          "pemadam kebakaran",
+          "guru",
+          "penjahit"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Tempat Umum",
+    "desc": "Kenali fungsi tempat umum.",
+    "icon": "🏫",
+    "rows": [
+      {
+        "q": "Tempat meminjam buku?",
+        "a": "perpustakaan",
+        "opts": [
+          "perpustakaan",
+          "kolam renang",
+          "terminal"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Tempat belajar bersama guru?",
+        "a": "sekolah",
+        "opts": [
+          "sekolah",
+          "pasar",
+          "stasiun"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Tempat membeli sayur dan buah?",
+        "a": "pasar",
+        "opts": [
+          "pasar",
+          "perpustakaan",
+          "bandara"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Tempat berobat saat sakit?",
+        "a": "puskesmas",
+        "opts": [
+          "puskesmas",
+          "taman bermain",
+          "stasiun"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Makanan Nusantara",
+    "desc": "Kenali bahan makanan Indonesia yang umum.",
+    "icon": "🍚",
+    "rows": [
+      {
+        "q": "Nasi terbuat dari?",
+        "a": "beras",
+        "opts": [
+          "beras",
+          "batu",
+          "kertas"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Tempe biasanya terbuat dari?",
+        "a": "kedelai",
+        "opts": [
+          "kedelai",
+          "kapas",
+          "kayu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Ketupat dibungkus dengan?",
+        "a": "janur",
+        "opts": [
+          "janur",
+          "kertas koran",
+          "kain sepatu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Jagung dapat diolah menjadi?",
+        "a": "jagung rebus",
+        "opts": [
+          "jagung rebus",
+          "kursi",
+          "kaca"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Permainan Tradisional",
+    "desc": "Kenali perlengkapan permainan lokal.",
+    "icon": "🪁",
+    "rows": [
+      {
+        "q": "Layang-layang dimainkan dengan?",
+        "a": "benang",
+        "opts": [
+          "benang",
+          "sendok",
+          "sisir"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Congklak memakai?",
+        "a": "biji dan papan berlubang",
+        "opts": [
+          "biji dan papan berlubang",
+          "payung",
+          "bola besar"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Engklek biasanya menggunakan?",
+        "a": "petak di tanah dan gaco",
+        "opts": [
+          "petak di tanah dan gaco",
+          "kompor",
+          "gelas kaca"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bermain kelereng menggunakan?",
+        "a": "kelereng",
+        "opts": [
+          "kelereng",
+          "buku",
+          "kertas tisu"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Motif Berulang",
+    "desc": "Kenali pola sederhana yang terinspirasi anyaman.",
+    "icon": "🧵",
+    "rows": [
+      {
+        "q": "Lanjutkan motif ini.",
+        "a": "◆",
+        "opts": [
+          "◆",
+          "◇",
+          "●"
+        ],
+        "v": "◆ ◇ ◆ ◇ ?"
+      },
+      {
+        "q": "Lanjutkan motif ini.",
+        "a": "▲",
+        "opts": [
+          "▲",
+          "▼",
+          "■"
+        ],
+        "v": "▲ ▼ ▲ ▼ ?"
+      },
+      {
+        "q": "Lanjutkan motif ini.",
+        "a": "▧",
+        "opts": [
+          "▧",
+          "▨",
+          "●"
+        ],
+        "v": "▧ ▨ ▧ ▨ ?"
+      },
+      {
+        "q": "Lanjutkan motif ini.",
+        "a": "●",
+        "opts": [
+          "●",
+          "○",
+          "◆"
+        ],
+        "v": "● ○ ● ○ ?"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Bendera Indonesia",
+    "desc": "Mengenal warna dan susunan bendera.",
+    "icon": "🇮🇩",
+    "rows": [
+      {
+        "q": "Warna bendera Indonesia?",
+        "a": "merah dan putih",
+        "opts": [
+          "merah dan putih",
+          "hijau dan biru",
+          "kuning dan ungu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Warna bagian atas bendera Indonesia?",
+        "a": "merah",
+        "opts": [
+          "merah",
+          "putih",
+          "biru"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Warna bagian bawah bendera Indonesia?",
+        "a": "putih",
+        "opts": [
+          "putih",
+          "merah",
+          "hijau"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bendera Indonesia memiliki berapa warna utama?",
+        "a": "dua",
+        "opts": [
+          "dua",
+          "satu",
+          "empat"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Alat Musik Nusantara",
+    "desc": "Kenali cara memainkan alat musik tradisional.",
+    "icon": "🎶",
+    "rows": [
+      {
+        "q": "Angklung biasanya dimainkan dengan?",
+        "a": "digoyangkan",
+        "opts": [
+          "digoyangkan",
+          "ditiup",
+          "digambar"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kendang biasanya dimainkan dengan?",
+        "a": "dipukul",
+        "opts": [
+          "dipukul",
+          "ditiup",
+          "dipotong"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Suling biasanya dimainkan dengan?",
+        "a": "ditiup",
+        "opts": [
+          "ditiup",
+          "dipotong",
+          "digoyangkan"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Gong biasanya dimainkan dengan?",
+        "a": "dipukul",
+        "opts": [
+          "dipukul",
+          "diputar",
+          "ditiup"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Budaya & Sekitar Kita",
+    "title": "Gotong Royong",
+    "desc": "Latih nilai kebersamaan di lingkungan.",
+    "icon": "🏘️",
+    "rows": [
+      {
+        "q": "Kerja bakti membersihkan kelas. Apa yang baik?",
+        "a": "ambil bagian sesuai kemampuan",
+        "opts": [
+          "ambil bagian sesuai kemampuan",
+          "mengganggu",
+          "membuang sampah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Tetangga berbeda kebiasaan. Sikap kita?",
+        "a": "hormat",
+        "opts": [
+          "hormat",
+          "ejek",
+          "larang"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bermain bersama di taman. Apa yang dilakukan?",
+        "a": "jaga fasilitas",
+        "opts": [
+          "jaga fasilitas",
+          "rusak bangku",
+          "buang sampah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman kesulitan membawa alat. Apa yang baik?",
+        "a": "tawarkan bantuan",
+        "opts": [
+          "tawarkan bantuan",
+          "tertawakan",
+          "sembunyikan"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Menara Balok",
+    "desc": "Pilih strategi supaya bangunan lebih stabil.",
+    "icon": "🏗️",
+    "rows": [
+      {
+        "q": "Supaya menara balok stabil, dasar sebaiknya?",
+        "a": "lebar",
+        "opts": [
+          "lebar",
+          "sangat kecil",
+          "miring"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Menara mulai goyah. Apa yang coba dilakukan?",
+        "a": "susun ulang pelan",
+        "opts": [
+          "susun ulang pelan",
+          "dorong",
+          "lempar"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Ingin membuat jembatan balok. Apa yang dibutuhkan?",
+        "a": "penyangga",
+        "opts": [
+          "penyangga",
+          "air panas",
+          "pisau"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Teman ingin membuat bentuk berbeda. Sikap?",
+        "a": "ajak mencoba ide",
+        "opts": [
+          "ajak mencoba ide",
+          "paksa sama",
+          "robohkan"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Cerita Berurutan",
+    "desc": "Susun kejadian sehari-hari secara logis.",
+    "icon": "📚",
+    "rows": [
+      {
+        "q": "Urutan menanam biji?",
+        "a": "isi tanah, tanam biji, siram",
+        "opts": [
+          "isi tanah, tanam biji, siram",
+          "siram, petik, tanam",
+          "petik, makan, isi tanah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Urutan memakai sepatu?",
+        "a": "kaus kaki, sepatu, rapikan tali",
+        "opts": [
+          "kaus kaki, sepatu, rapikan tali",
+          "tali, sepatu, kaus kaki",
+          "sepatu, kaus kaki, bangku"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Urutan membaca buku?",
+        "a": "pilih buku, buka, baca",
+        "opts": [
+          "pilih buku, buka, baca",
+          "baca, tutup, pilih",
+          "buka, sobek, baca"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Urutan membuat jus bersama dewasa?",
+        "a": "cuci buah, siapkan, olah",
+        "opts": [
+          "cuci buah, siapkan, olah",
+          "olah, cuci, ambil",
+          "buang buah, cuci, olah"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Tenggelam atau Terapung",
+    "desc": "Amati prediksi sederhana tentang benda.",
+    "icon": "💧",
+    "rows": [
+      {
+        "q": "Batu kecil dalam air biasanya?",
+        "a": "tenggelam",
+        "opts": [
+          "tenggelam",
+          "terbang",
+          "mencair"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Potongan gabus di air biasanya?",
+        "a": "terapung",
+        "opts": [
+          "terapung",
+          "tenggelam langsung",
+          "terbakar"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Balon berisi udara di atas air biasanya?",
+        "a": "terapung",
+        "opts": [
+          "terapung",
+          "tenggelam selalu",
+          "membeku"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Koin logam di air biasanya?",
+        "a": "tenggelam",
+        "opts": [
+          "tenggelam",
+          "terapung seperti gabus",
+          "hilang seketika"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Tekstur Benda",
+    "desc": "Kenali tekstur melalui contoh yang aman.",
+    "icon": "🧶",
+    "rows": [
+      {
+        "q": "Kapas biasanya terasa?",
+        "a": "lembut",
+        "opts": [
+          "lembut",
+          "tajam",
+          "kasar sekali"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kertas amplas biasanya terasa?",
+        "a": "kasar",
+        "opts": [
+          "kasar",
+          "lembut seperti kapas",
+          "basah selalu"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kain sutra biasanya terasa?",
+        "a": "halus",
+        "opts": [
+          "halus",
+          "berduri",
+          "berpasir"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Batu yang tidak dipoles bisa terasa?",
+        "a": "kasar",
+        "opts": [
+          "kasar",
+          "seperti kapas",
+          "cair"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Cahaya dan Bayangan",
+    "desc": "Amati hubungan benda dengan cahaya.",
+    "icon": "🔦",
+    "rows": [
+      {
+        "q": "Bayangan muncul jika cahaya terhalang oleh?",
+        "a": "benda",
+        "opts": [
+          "benda",
+          "bau",
+          "suara"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Saat lampu padam, bayangan dari lampu?",
+        "a": "hilang",
+        "opts": [
+          "hilang",
+          "bertambah terang",
+          "berubah jadi air"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bayangan tangan muncul pada?",
+        "a": "permukaan yang menerima cahaya",
+        "opts": [
+          "permukaan yang menerima cahaya",
+          "suara",
+          "bau"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Alat yang membantu melihat dalam gelap?",
+        "a": "senter",
+        "opts": [
+          "senter",
+          "buku",
+          "sisir"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Pilah Suara",
+    "desc": "Kenali sumber bunyi di sekitar.",
+    "icon": "🔔",
+    "rows": [
+      {
+        "q": "Bunyi bel sekolah berasal dari?",
+        "a": "bel",
+        "opts": [
+          "bel",
+          "buku tertutup",
+          "kertas diam"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bunyi tepuk berasal dari?",
+        "a": "tangan bertemu",
+        "opts": [
+          "tangan bertemu",
+          "mata",
+          "hidung"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bunyi hujan berasal dari?",
+        "a": "tetes air mengenai permukaan",
+        "opts": [
+          "tetes air mengenai permukaan",
+          "matahari",
+          "pakaian kering"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Bunyi gitar berasal dari?",
+        "a": "senar bergetar",
+        "opts": [
+          "senar bergetar",
+          "bola diam",
+          "kursi"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Bangun Imajinasi",
+    "desc": "Pilih penggunaan bahan aman untuk berkarya.",
+    "icon": "✂️",
+    "rows": [
+      {
+        "q": "Kardus kosong bisa dibuat?",
+        "a": "rumah mainan",
+        "opts": [
+          "rumah mainan",
+          "minuman",
+          "makanan langsung"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Gulungan kertas bekas dapat dibuat?",
+        "a": "teropong mainan",
+        "opts": [
+          "teropong mainan",
+          "sabun",
+          "buah"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Daun kering dapat dipakai untuk?",
+        "a": "kolase",
+        "opts": [
+          "kolase",
+          "obat tanpa izin",
+          "makanan sembarang"
+        ],
+        "v": ""
+      },
+      {
+        "q": "Kotak bersih dapat menjadi?",
+        "a": "wadah mainan",
+        "opts": [
+          "wadah mainan",
+          "tempat api",
+          "gelas air panas"
+        ],
+        "v": ""
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Maze Arah Mini",
+    "desc": "Pilih langkah sederhana berdasarkan tanda panah.",
+    "icon": "🗺️",
+    "rows": [
+      {
+        "q": "Agar sampai bintang, pilih arah yang ditunjuk.",
+        "a": "atas",
+        "opts": [
+          "atas",
+          "bawah",
+          "kiri"
+        ],
+        "v": "⭐\n↑\n●"
+      },
+      {
+        "q": "Agar sampai bintang, pilih arah yang ditunjuk.",
+        "a": "bawah",
+        "opts": [
+          "bawah",
+          "atas",
+          "kiri"
+        ],
+        "v": "●\n↓\n⭐"
+      },
+      {
+        "q": "Agar sampai bintang, pilih arah yang ditunjuk.",
+        "a": "kiri",
+        "opts": [
+          "kiri",
+          "atas",
+          "bawah"
+        ],
+        "v": "⭐ ← ●"
+      },
+      {
+        "q": "Agar sampai bintang, pilih arah yang ditunjuk.",
+        "a": "kanan",
+        "opts": [
+          "kanan",
+          "atas",
+          "bawah"
+        ],
+        "v": "● → ⭐"
+      }
+    ],
+    "mode": "quiz"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Memory Alam",
+    "desc": "Cari pasangan gambar tumbuhan dan alam.",
+    "icon": "🍃",
+    "rows": [
+      "🌻",
+      "🌳",
+      "🍄",
+      "🌿",
+      "🌼",
+      "🍂"
+    ],
+    "mode": "memory"
+  },
+  {
+    "cat": "Eksplorasi Kreatif",
+    "title": "Pola Gerak Kreatif",
+    "desc": "Rangkai pola gerak dan tirukan bersama pendamping.",
+    "icon": "🤸",
+    "rows": [
+      {
+        "q": "Gerakan berikutnya?",
+        "a": "Lompat",
+        "opts": [
+          "Lompat",
+          "Putar",
+          "Diam"
+        ],
+        "v": "Lompat · Putar · Lompat · Putar · ?"
+      },
+      {
+        "q": "Gerakan berikutnya?",
+        "a": "Tepuk",
+        "opts": [
+          "Tepuk",
+          "Langkah",
+          "Lompat"
+        ],
+        "v": "Tepuk · Langkah · Tepuk · Langkah · ?"
+      },
+      {
+        "q": "Gerakan berikutnya?",
+        "a": "Rentang tangan",
+        "opts": [
+          "Rentang tangan",
+          "Tepuk",
+          "Putar"
+        ],
+        "v": "Rentang tangan · Tepuk · Rentang tangan · Tepuk · ?"
+      },
+      {
+        "q": "Gerakan berikutnya?",
+        "a": "Langkah",
+        "opts": [
+          "Langkah",
+          "Diam",
+          "Tepuk"
+        ],
+        "v": "Langkah · Diam · Langkah · Diam · ?"
+      }
+    ],
+    "mode": "quiz"
+  }
+];
+const main=document.getElementById('main'),voiceBtn=document.getElementById('voice'),homeBtn=document.getElementById('navHome');
+let voice=true,lastSpeech='',current=null,questions=[],round=0,score=0,locked=false,mem=[],selected=[],matched=0,tries=0,epoch=0,category='Semua',search='';
+function escapeHTML(x){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function shuffle(arr){let a=arr.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function stopVoice(){if('speechSynthesis' in window)window.speechSynthesis.cancel()}
+function playVoice(s,remember=true){if(remember)lastSpeech=s;if(!voice||!('speechSynthesis' in window))return;try{stopVoice();let u=new SpeechSynthesisUtterance(s);u.lang='id-ID';u.rate=.82;u.pitch=1.05;let voices=window.speechSynthesis.getVoices();let id=voices.find(v=>/^id[-_]/i.test(v.lang))||voices.find(v=>v.lang==='id');if(id)u.voice=id;window.speechSynthesis.speak(u)}catch{}}
+function spokenOption(s){return String(s).replace(/🍎/gu,'apel').replace(/🔴/gu,'lingkaran merah').replace(/🔵/gu,'lingkaran biru').replace(/🟡/gu,'lingkaran kuning').replace(/🟢/gu,'lingkaran hijau').replace(/🟣/gu,'lingkaran ungu').replace(/🟠/gu,'lingkaran oranye').replace(/🟤/gu,'lingkaran cokelat').replace(/⚫/gu,'lingkaran hitam').replace(/●/g,'lingkaran penuh').replace(/○/g,'lingkaran kosong').replace(/■/g,'persegi').replace(/▲/g,'segitiga menghadap atas').replace(/▼/g,'segitiga menghadap bawah').replace(/▬/g,'persegi panjang').replace(/◆/g,'belah ketupat penuh').replace(/◇/g,'belah ketupat kosong').replace(/▧/g,'kotak bergaris').replace(/▨/g,'kotak garis silang').replace(/🍌/gu,'pisang').replace(/🍇/gu,'anggur').replace(/🍊/gu,'jeruk').replace(/🐶/gu,'anjing').replace(/🐱/gu,'kucing').replace(/🐟/gu,'ikan').replace(/⭐/gu,'bintang').replace(/🌙/gu,'bulan').replace(/🌼/gu,'bunga').replace(/📚/gu,'buku').replace(/✏️/gu,'pensil').replace(/🎒/gu,'tas').replace(/↑/g,'atas').replace(/↓/g,'bawah').replace(/←/g,'kiri').replace(/→/g,'kanan')}
+function speechText(q){return q.q+'. Pilihan: '+q.opts.map(spokenOption).join(', ')+'.'}
+function toggleVoice(){voice=!voice;stopVoice();voiceBtn.textContent=voice?'🔊 Suara aktif':'🔇 Suara mati';voiceBtn.setAttribute('aria-pressed',String(voice));if(voice)playVoice(lastSpeech||'Suara aktif. Selamat bermain.')}
+voiceBtn.addEventListener('click',toggleVoice);homeBtn.addEventListener('click',()=>home());
+function ui(el,name,fn){const x=el.querySelector(name);if(x)x.addEventListener('click',fn)}
+function home(){epoch++;stopVoice();current=null;main.innerHTML='<section class="hero"><div><span class="chip">100 aktivitas · Usia 4–6 tahun</span><h2>Belajar sambil bermain, setiap hari!</h2><p>Pilih permainan yang sesuai minat anak. Hitung, dengarkan, ingat, cari pasangan, kenali alam, dan praktikkan kebiasaan baik.</p><span class="muted">Suara instruksi Bahasa Indonesia jika perangkat mendukung. Dampingi anak; tidak ada batas waktu.</span></div><div class="hero-art" aria-hidden="true">🧩</div></section><div class="filters"><label>Cari permainan<input id="search" type="search" autocomplete="off" placeholder="Contoh: angka, buah, emosi"></label><label>Kategori<select id="category"></select></label></div><section class="list-head"><h2>Pilih aktivitas</h2><span id="count" class="muted"></span></section><section class="grid" id="cards"></section><p class="note">Panduan pendamping: pilih satu aktivitas sesuai kesiapan anak, baca atau dengarkan bersama, hargai usaha anak, dan selingi dengan bermain nyata. Skor bukan alat diagnosis perkembangan.</p>';
+ const sel=main.querySelector('#category');for(const c of ['Semua',...new Set(G.map(g=>g.cat))]){let o=document.createElement('option');o.value=c;o.textContent=c;sel.append(o)}sel.value=category;main.querySelector('#search').value=search;ui(main,'#category',e=>{category=e.target.value;renderCards()});main.querySelector('#search').addEventListener('input',e=>{search=e.target.value;renderCards()});renderCards();window.scrollTo(0,0)}
+function renderCards(){const cards=main.querySelector('#cards');const q=search.trim().toLowerCase();let list=G.map((g,i)=>({g,i})).filter(({g})=>(category==='Semua'||g.cat===category)&&(!q||(g.title+' '+g.desc+' '+g.cat).toLowerCase().includes(q)));main.querySelector('#count').textContent=list.length+' dari '+G.length+' aktivitas';cards.innerHTML=list.length?list.map(({g,i})=>'<article class="card"><div class="top"><span class="icon" aria-hidden="true">'+escapeHTML(g.icon)+'</span><span class="chip">'+escapeHTML(g.mode==='memory'?'Ingatan':g.mode==='count'?'2 tingkat':g.rows.length+' soal')+'</span></div><h3>'+escapeHTML(g.title)+'</h3><p>'+escapeHTML(g.desc)+'</p><p class="muted">'+escapeHTML(g.cat)+'</p><button class="play" data-id="'+i+'">Mulai bermain</button></article>').join(''):'<p>Tidak ditemukan. Coba kata lain atau pilih Semua kategori.</p>';cards.querySelectorAll('button[data-id]').forEach(b=>b.addEventListener('click',()=>begin(Number(b.dataset.id))))}
+function begin(i){epoch++;current=i;let g=G[i];window.scrollTo(0,0);if(g.mode==='count'){main.innerHTML='<section class="screen"><div class="badge" aria-hidden="true">🍎</div><h2>Petualangan Angka</h2><p>Hitung apel dan pilih angka yang tepat. Pilih tingkat permainan.</p><div class="options"><button class="primary" id="level5">Angka 1–5</button><button class="primary" id="level10">Angka 1–10</button></div><button class="secondary" id="back">Kembali</button></section>';ui(main,'#level5',()=>startCount(5));ui(main,'#level10',()=>startCount(10));ui(main,'#back',home);playVoice('Petualangan angka. Pilih angka satu sampai lima, atau angka satu sampai sepuluh.');return}if(g.mode==='memory'){startMemory();return}questions=shuffle(g.rows).map(x=>({...x,opts:shuffle(x.opts)}));round=score=0;renderQuestion()}
+let countLevel=5;
+function countQuestion(n,max){let others=shuffle(Array.from({length:max},(_,i)=>String(i+1)).filter(x=>x!==String(n))).slice(0,2);return {q:'Berapa jumlah apel?',v:Array(n).fill('🍎').join(' '),a:String(n),opts:shuffle([String(n),...others])}}
+function startCount(max){countLevel=max;questions=Array.from({length:10},()=>countQuestion(1+Math.floor(Math.random()*max),max));round=score=0;renderQuestion()}
+function renderQuestion(){if(round>=questions.length){finish();return}locked=false;const q=questions[round],g=G[current];main.innerHTML='<section class="screen"><div class="navrow"><button class="secondary" id="back">Kembali</button><span class="chip">Soal '+(round+1)+' / '+questions.length+'</span><button id="repeat" class="secondary">🔊 Dengarkan</button></div><div class="bar" role="progressbar" aria-label="Progres" aria-valuenow="'+round+'" aria-valuemin="0" aria-valuemax="'+questions.length+'"><i style="width:'+round/questions.length*100+'%"></i></div><p class="muted">'+escapeHTML(g.title)+' · Benar '+score+'</p>'+(q.v?'<div class="visual" aria-label="Gambar atau pola soal">'+escapeHTML(q.v)+'</div>':'')+'<h2 class="question">'+escapeHTML(q.q)+'</h2><div class="options">'+q.opts.map((x,i)=>'<button class="opt" data-opt="'+i+'">'+escapeHTML(x)+'</button>').join('')+'</div><div class="feedback" id="feedback" aria-live="polite"></div><button class="primary" id="next" hidden>Lanjut ▶</button></section>';ui(main,'#back',home);ui(main,'#repeat',()=>playVoice(speechText(q)));main.querySelectorAll('button[data-opt]').forEach(b=>b.addEventListener('click',()=>answer(Number(b.dataset.opt))));ui(main,'#next',()=>{round++;renderQuestion()});playVoice(speechText(q))}
+function answer(index){if(locked)return;locked=true;let q=questions[round],ok=q.opts[index]===q.a;if(ok)score++;main.querySelectorAll('button[data-opt]').forEach((b,i)=>{b.disabled=true;if(q.opts[i]===q.a)b.classList.add('correct');else if(i===index)b.classList.add('wrong')});main.querySelector('#feedback').textContent=ok?'Hebat, jawabanmu benar! 🌟':'Tetap semangat! Jawabannya: '+q.a+'.';main.querySelector('#next').hidden=false;playVoice(ok?'Hebat, jawabanmu benar.':'Tetap semangat. Jawabannya '+spokenOption(q.a)+'.',false)}
+function finish(){let g=G[current];main.innerHTML='<section class="screen"><div class="badge" aria-hidden="true">🏆</div><h2>Permainan selesai!</h2><p>Jawaban benar: <strong>'+score+' / '+questions.length+'</strong></p><p>'+('⭐'.repeat(Math.max(1,Math.ceil(score/questions.length*5))))+'</p><p>Terima kasih sudah mencoba. Istirahat jika perlu, atau pilih permainan lain.</p><div class="options"><button class="primary" id="again">Main lagi</button><button class="secondary" id="back">Pilih game lain</button></div></section>';ui(main,'#again',()=>g.mode==='count'?startCount(countLevel):begin(current));ui(main,'#back',home);playVoice('Permainan selesai. Jawaban benar '+score+' dari '+questions.length+'. Hebat sudah berusaha.')}
+function startMemory(){epoch++;const g=G[current];mem=shuffle([...g.rows,...g.rows]).map(v=>({v,open:false,matched:false}));selected=[];matched=tries=0;locked=false;renderMemory('Balik dua kartu dan temukan pasangan yang sama.');playVoice('Balik dua kartu dan cari gambar yang sama.')}
+function renderMemory(msg){const g=G[current];main.innerHTML='<section class="screen"><div class="navrow"><button class="secondary" id="back">Kembali</button><span class="chip">Pasangan '+matched+' / '+g.rows.length+'</span><button id="repeat" class="secondary">🔊 Dengarkan</button></div><h2>'+escapeHTML(g.title)+'</h2><div class="memory">'+mem.map((a,i)=>'<button class="tile'+(a.open?' open':'')+(a.matched?' matched':'')+'" data-tile="'+i+'" aria-label="'+(a.open||a.matched?'Kartu '+escapeHTML(a.v):'Kartu tertutup '+(i+1))+'" '+(a.matched?'disabled':'')+'>'+(a.open||a.matched?escapeHTML(a.v):'?')+'</button>').join('')+'</div><p class="feedback" role="status">'+escapeHTML(msg)+'</p><p class="muted">Percobaan: '+tries+'</p><button class="secondary" id="restart">Acak dan mulai lagi</button></section>';ui(main,'#back',home);ui(main,'#repeat',()=>playVoice('Temukan dua kartu dengan gambar yang sama.'));ui(main,'#restart',startMemory);main.querySelectorAll('button[data-tile]').forEach(b=>b.addEventListener('click',()=>flip(Number(b.dataset.tile))))}
+function flip(i){if(locked||mem[i].open||mem[i].matched)return;mem[i].open=true;selected.push(i);if(selected.length===1){renderMemory('Pilih satu kartu lagi.');return}locked=true;tries++;let [a,b]=selected;if(mem[a].v===mem[b].v){mem[a].matched=mem[b].matched=true;matched++;selected=[];locked=false;if(matched===G[current].rows.length){renderMemory('Hebat! Semua pasangan ditemukan.');playVoice('Hebat, semua pasangan ditemukan.');return}renderMemory('Cocok! Cari pasangan berikutnya.');playVoice('Cocok! Hebat.',false)}else{renderMemory('Belum cocok. Ingat letak kartunya.');playVoice('Belum cocok. Coba lagi.',false);const e=epoch;setTimeout(()=>{if(epoch!==e)return;mem[a].open=mem[b].open=false;selected=[];locked=false;renderMemory('Coba pilih dua kartu lain.')},950)}}
+home();
+</script></body></html>
